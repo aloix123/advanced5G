@@ -1,0 +1,76 @@
+Linux 5.15.0-198-generic (lima-upf-vm) 	11/18/26 	_aarch64_	(1 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:48        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:48      112       608    2.00    4.00    0.00    0.00    6.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:48      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:49        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:49      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:49      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:50        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:50      112       608    1.00    5.00    0.00    0.00    6.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:50      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:51        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:51      112       608    2.00    4.00    0.00    0.00    6.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:51      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:52        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:52      112       608    0.00    7.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:52      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:53        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:53      112       608    2.00    6.00    0.00    0.00    8.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:53      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:54        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:54      112       608    1.00    4.00    0.00    0.00    5.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:54      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:55        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:55      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:55      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:56        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:56      112       608    1.00    7.00    0.00    0.00    8.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:56      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:57        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:57      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:57      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:58        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:58      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:58      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:26:59        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:26:59      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:26:59      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:27:00        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:27:00      112       608    2.00    6.00    0.00    0.00    8.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:27:00      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:27:01        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:27:01      112       608    2.00    6.00    0.00    0.00    8.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:27:01      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+00:27:02        0         1    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00  102380   11116   1.12  systemd
+00:27:02      112       608    2.00    5.00    0.00    0.00    7.00     0      0.00      0.00  364724   85468   8.65  open5gs-upfd
+00:27:02      501       677    0.00    0.00    0.00    0.00    0.00     0      0.00      0.00   17416    9020   0.91  systemd

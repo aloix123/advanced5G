@@ -1,0 +1,2 @@
+Filesystem     1M-blocks  Used Available Use% Mounted on
+/dev/vda1           9749  2021      7712  21% /

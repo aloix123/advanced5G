@@ -1,0 +1,7 @@
+UERANSIM v3.3.0
+[2026-11-17 21:23:48.980] [sctp] [info] Trying to establish SCTP connection... (192.168.104.4:38412)
+[2026-11-17 21:23:48.981] [sctp] [info] SCTP connection established (192.168.104.4:38412)
+[2026-11-17 21:23:48.982] [sctp] [debug] SCTP association setup ascId[110]
+[2026-11-17 21:23:48.982] [ngap] [debug] Sending NG Setup Request
+[2026-11-17 21:23:48.986] [ngap] [debug] NG Setup Response received
+[2026-11-17 21:23:48.986] [ngap] [info] NG Setup procedure is successful

@@ -1,0 +1,15 @@
+== Mac-side allocated VM disk (du -k ~/.lima/<vm>/disk, sparse file)
+cnf-host 4466564 KB
+== df -m / (cnf-host)
+Filesystem     1M-blocks  Used Available Use% Mounted on
+/dev/vda1          29593  4499     25078  16% /
+== docker image ls
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+mongo:8.0       bdc216e9d5a6       1.27GB          310MB   U    
+open5gs:local   d10b932ff605        355MB           86MB   U    
+== docker system df
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          2         2         1.622GB   0B (0%)
+Containers      12        12        233.5kB   0B (0%)
+Local Volumes   4         2         211MB     0B (0%)
+Build Cache     8         0         355.7MB   20.48kB

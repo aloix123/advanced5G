@@ -1,0 +1,3 @@
+scenario,fault,run,service_s,ping_tx,ping_rx,outage_s,session_alive_end
+S2,cnf-host_poweroff,1,24.560,843,30,86.91,0
+S2,cnf-host_poweroff,2,10.573,839,30,86.94,0

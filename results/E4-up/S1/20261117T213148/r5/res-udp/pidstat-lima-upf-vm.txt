@@ -1,0 +1,46 @@
+Linux 5.15.0-198-generic (lima-upf-vm) 	11/17/26 	_aarch64_	(1 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:10      112       608    0.00    6.00    0.00    0.00    6.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:11      112       608    0.00    8.00    0.00    0.00    8.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:12      112       608    2.00    6.00    0.00    0.00    8.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:13      112       608    1.00    4.00    0.00    0.00    5.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:14      112       608    1.98    5.94    0.00    0.00    7.92     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:15      112       608    3.00    4.00    0.00    0.00    7.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:16      112       608    2.00    7.00    0.00    0.00    9.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:17      112       608    1.00    7.00    0.00    0.00    8.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:18      112       608    1.00    7.00    0.00    0.00    8.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:19      112       608    2.00    8.00    0.00    0.00   10.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:20      112       608    1.00    6.00    0.00    0.00    7.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:21      112       608    4.00    8.00    0.00    0.00   12.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:22      112       608    3.00    9.00    0.00    0.00   12.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:23      112       608    3.00    8.00    0.00    0.00   11.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:36:24      112       608    3.00    3.00    0.00    0.00    6.00     0      0.00      0.00  364724   77880   7.88  open5gs-upfd

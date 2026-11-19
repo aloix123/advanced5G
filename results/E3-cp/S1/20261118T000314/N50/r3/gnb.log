@@ -1,0 +1,257 @@
+UERANSIM v3.3.0
+[2026-11-18 00:09:10.972] [sctp] [info] Trying to establish SCTP connection... (192.168.104.4:38412)
+[2026-11-18 00:09:10.975] [sctp] [info] SCTP connection established (192.168.104.4:38412)
+[2026-11-18 00:09:10.975] [sctp] [debug] SCTP association setup ascId[439]
+[2026-11-18 00:09:10.975] [ngap] [debug] Sending NG Setup Request
+[2026-11-18 00:09:10.979] [ngap] [debug] NG Setup Response received
+[2026-11-18 00:09:10.979] [ngap] [info] NG Setup procedure is successful
+[2026-11-18 00:09:11.054] [rrc] [debug] UE[1] new signal detected
+[2026-11-18 00:09:11.055] [rrc] [debug] UE[2] new signal detected
+[2026-11-18 00:09:11.055] [rrc] [debug] UE[3] new signal detected
+[2026-11-18 00:09:11.061] [rrc] [info] RRC Setup for UE[3]
+[2026-11-18 00:09:11.063] [rrc] [info] RRC Setup for UE[2]
+[2026-11-18 00:09:11.063] [rrc] [debug] UE[4] new signal detected
+[2026-11-18 00:09:11.063] [rrc] [debug] UE[5] new signal detected
+[2026-11-18 00:09:11.064] [rrc] [debug] UE[6] new signal detected
+[2026-11-18 00:09:11.065] [rrc] [debug] UE[7] new signal detected
+[2026-11-18 00:09:11.065] [rrc] [debug] UE[8] new signal detected
+[2026-11-18 00:09:11.066] [rrc] [debug] UE[9] new signal detected
+[2026-11-18 00:09:11.070] [rrc] [debug] UE[10] new signal detected
+[2026-11-18 00:09:11.071] [rrc] [debug] UE[11] new signal detected
+[2026-11-18 00:09:11.071] [rrc] [debug] UE[12] new signal detected
+[2026-11-18 00:09:11.072] [rrc] [debug] UE[13] new signal detected
+[2026-11-18 00:09:11.072] [rrc] [debug] UE[14] new signal detected
+[2026-11-18 00:09:11.072] [rrc] [debug] UE[15] new signal detected
+[2026-11-18 00:09:11.072] [rrc] [debug] UE[16] new signal detected
+[2026-11-18 00:09:11.073] [rrc] [debug] UE[17] new signal detected
+[2026-11-18 00:09:11.074] [rrc] [debug] UE[18] new signal detected
+[2026-11-18 00:09:11.074] [rrc] [debug] UE[19] new signal detected
+[2026-11-18 00:09:11.075] [rrc] [debug] UE[20] new signal detected
+[2026-11-18 00:09:11.075] [rrc] [debug] UE[21] new signal detected
+[2026-11-18 00:09:11.075] [rrc] [debug] UE[22] new signal detected
+[2026-11-18 00:09:11.075] [rrc] [debug] UE[23] new signal detected
+[2026-11-18 00:09:11.076] [rrc] [debug] UE[24] new signal detected
+[2026-11-18 00:09:11.076] [rrc] [debug] UE[25] new signal detected
+[2026-11-18 00:09:11.077] [rrc] [debug] UE[26] new signal detected
+[2026-11-18 00:09:11.082] [rrc] [debug] UE[27] new signal detected
+[2026-11-18 00:09:11.085] [rrc] [debug] UE[28] new signal detected
+[2026-11-18 00:09:11.085] [rrc] [info] RRC Setup for UE[6]
+[2026-11-18 00:09:11.085] [rrc] [info] RRC Setup for UE[11]
+[2026-11-18 00:09:11.073] [ngap] [debug] Initial NAS message received from UE[3]
+[2026-11-18 00:09:11.085] [ngap] [debug] Initial NAS message received from UE[2]
+[2026-11-18 00:09:11.088] [rrc] [info] RRC Setup for UE[15]
+[2026-11-18 00:09:11.089] [rrc] [info] RRC Setup for UE[1]
+[2026-11-18 00:09:11.094] [rrc] [info] RRC Setup for UE[4]
+[2026-11-18 00:09:11.094] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-11-18 00:09:11.096] [rrc] [info] RRC Setup for UE[5]
+[2026-11-18 00:09:11.096] [rrc] [info] RRC Setup for UE[24]
+[2026-11-18 00:09:11.096] [ngap] [debug] Initial NAS message received from UE[4]
+[2026-11-18 00:09:11.096] [rrc] [info] RRC Setup for UE[21]
+[2026-11-18 00:09:11.097] [rrc] [info] RRC Setup for UE[13]
+[2026-11-18 00:09:11.097] [ngap] [debug] Initial NAS message received from UE[6]
+[2026-11-18 00:09:11.097] [rrc] [info] RRC Setup for UE[14]
+[2026-11-18 00:09:11.097] [rrc] [info] RRC Setup for UE[8]
+[2026-11-18 00:09:11.100] [rrc] [info] RRC Setup for UE[7]
+[2026-11-18 00:09:11.100] [rrc] [info] RRC Setup for UE[12]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[11]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[13]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[5]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[21]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[15]
+[2026-11-18 00:09:11.100] [ngap] [debug] Initial NAS message received from UE[24]
+[2026-11-18 00:09:11.101] [ngap] [debug] Initial NAS message received from UE[8]
+[2026-11-18 00:09:11.100] [rrc] [info] RRC Setup for UE[20]
+[2026-11-18 00:09:11.104] [rrc] [debug] UE[29] new signal detected
+[2026-11-18 00:09:11.104] [rrc] [debug] UE[30] new signal detected
+[2026-11-18 00:09:11.104] [rrc] [info] RRC Setup for UE[9]
+[2026-11-18 00:09:11.108] [rrc] [debug] UE[31] new signal detected
+[2026-11-18 00:09:11.108] [rrc] [info] RRC Setup for UE[22]
+[2026-11-18 00:09:11.108] [rrc] [info] RRC Setup for UE[17]
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[32] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[33] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[34] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[35] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[36] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[37] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[38] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[39] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[40] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[41] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[42] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[43] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[44] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[45] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[46] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[47] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[48] new signal detected
+[2026-11-18 00:09:11.109] [rrc] [debug] UE[49] new signal detected
+[2026-11-18 00:09:11.110] [rrc] [debug] UE[50] new signal detected
+[2026-11-18 00:09:11.110] [rrc] [info] RRC Setup for UE[10]
+[2026-11-18 00:09:11.104] [ngap] [debug] Initial NAS message received from UE[7]
+[2026-11-18 00:09:11.110] [ngap] [debug] Initial NAS message received from UE[12]
+[2026-11-18 00:09:11.110] [ngap] [debug] Initial NAS message received from UE[14]
+[2026-11-18 00:09:11.138] [rrc] [info] RRC Setup for UE[18]
+[2026-11-18 00:09:11.139] [rrc] [info] RRC Setup for UE[16]
+[2026-11-18 00:09:11.139] [rrc] [info] RRC Setup for UE[19]
+[2026-11-18 00:09:11.139] [rrc] [info] RRC Setup for UE[27]
+[2026-11-18 00:09:11.139] [rrc] [info] RRC Setup for UE[26]
+[2026-11-18 00:09:11.139] [ngap] [debug] Initial NAS message received from UE[20]
+[2026-11-18 00:09:11.142] [rrc] [info] RRC Setup for UE[36]
+[2026-11-18 00:09:11.142] [rrc] [info] RRC Setup for UE[29]
+[2026-11-18 00:09:11.142] [rrc] [info] RRC Setup for UE[30]
+[2026-11-18 00:09:11.144] [rrc] [info] RRC Setup for UE[32]
+[2026-11-18 00:09:11.144] [rrc] [info] RRC Setup for UE[35]
+[2026-11-18 00:09:11.144] [rrc] [info] RRC Setup for UE[33]
+[2026-11-18 00:09:11.144] [rrc] [info] RRC Setup for UE[34]
+[2026-11-18 00:09:11.142] [ngap] [debug] Initial NAS message received from UE[9]
+[2026-11-18 00:09:11.144] [ngap] [debug] Initial NAS message received from UE[22]
+[2026-11-18 00:09:11.144] [ngap] [debug] Initial NAS message received from UE[17]
+[2026-11-18 00:09:11.144] [ngap] [debug] Initial NAS message received from UE[10]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[18]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[26]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[16]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[27]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[19]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[36]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[29]
+[2026-11-18 00:09:11.145] [rrc] [info] RRC Setup for UE[31]
+[2026-11-18 00:09:11.145] [rrc] [info] RRC Setup for UE[40]
+[2026-11-18 00:09:11.145] [ngap] [debug] Initial NAS message received from UE[30]
+[2026-11-18 00:09:11.146] [ngap] [debug] Initial NAS message received from UE[32]
+[2026-11-18 00:09:11.146] [ngap] [debug] Initial NAS message received from UE[33]
+[2026-11-18 00:09:11.146] [ngap] [debug] Initial NAS message received from UE[35]
+[2026-11-18 00:09:11.146] [ngap] [debug] Initial NAS message received from UE[34]
+[2026-11-18 00:09:11.156] [rrc] [info] RRC Setup for UE[38]
+[2026-11-18 00:09:11.156] [rrc] [info] RRC Setup for UE[42]
+[2026-11-18 00:09:11.156] [rrc] [info] RRC Setup for UE[23]
+[2026-11-18 00:09:11.156] [ngap] [debug] Initial NAS message received from UE[31]
+[2026-11-18 00:09:11.156] [ngap] [debug] Initial NAS message received from UE[40]
+[2026-11-18 00:09:11.161] [rrc] [info] RRC Setup for UE[41]
+[2026-11-18 00:09:11.161] [rrc] [info] RRC Setup for UE[37]
+[2026-11-18 00:09:11.161] [rrc] [info] RRC Setup for UE[39]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[42]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[41]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[38]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[39]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[23]
+[2026-11-18 00:09:11.161] [ngap] [debug] Initial NAS message received from UE[37]
+[2026-11-18 00:09:11.161] [rrc] [info] RRC Setup for UE[45]
+[2026-11-18 00:09:11.162] [ngap] [debug] Initial NAS message received from UE[45]
+[2026-11-18 00:09:11.164] [rrc] [info] RRC Setup for UE[28]
+[2026-11-18 00:09:11.164] [ngap] [debug] Initial NAS message received from UE[28]
+[2026-11-18 00:09:11.170] [rrc] [info] RRC Setup for UE[43]
+[2026-11-18 00:09:11.170] [rrc] [info] RRC Setup for UE[47]
+[2026-11-18 00:09:11.170] [ngap] [debug] Initial NAS message received from UE[43]
+[2026-11-18 00:09:11.170] [ngap] [debug] Initial NAS message received from UE[47]
+[2026-11-18 00:09:11.171] [rrc] [info] RRC Setup for UE[46]
+[2026-11-18 00:09:11.171] [rrc] [info] RRC Setup for UE[48]
+[2026-11-18 00:09:11.171] [rrc] [info] RRC Setup for UE[44]
+[2026-11-18 00:09:11.171] [rrc] [info] RRC Setup for UE[49]
+[2026-11-18 00:09:11.171] [rrc] [info] RRC Setup for UE[50]
+[2026-11-18 00:09:11.171] [ngap] [debug] Initial NAS message received from UE[46]
+[2026-11-18 00:09:11.171] [ngap] [debug] Initial NAS message received from UE[48]
+[2026-11-18 00:09:11.171] [ngap] [debug] Initial NAS message received from UE[44]
+[2026-11-18 00:09:11.171] [ngap] [debug] Initial NAS message received from UE[49]
+[2026-11-18 00:09:11.171] [ngap] [debug] Initial NAS message received from UE[50]
+[2026-11-18 00:09:11.179] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.190] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.215] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.221] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.222] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.225] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.226] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.234] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.235] [ngap] [info] PDU session resource(s) setup for UE[3] count[1]
+[2026-11-18 00:09:11.236] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.241] [ngap] [info] PDU session resource(s) setup for UE[2] count[1]
+[2026-11-18 00:09:11.244] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.244] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.248] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.248] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.252] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.252] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.257] [ngap] [info] PDU session resource(s) setup for UE[13] count[1]
+[2026-11-18 00:09:11.258] [ngap] [info] PDU session resource(s) setup for UE[5] count[1]
+[2026-11-18 00:09:11.258] [ngap] [info] PDU session resource(s) setup for UE[15] count[1]
+[2026-11-18 00:09:11.259] [ngap] [info] PDU session resource(s) setup for UE[7] count[1]
+[2026-11-18 00:09:11.259] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.261] [ngap] [info] PDU session resource(s) setup for UE[1] count[1]
+[2026-11-18 00:09:11.261] [ngap] [info] PDU session resource(s) setup for UE[11] count[1]
+[2026-11-18 00:09:11.282] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.284] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.284] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.288] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.290] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.292] [ngap] [info] PDU session resource(s) setup for UE[4] count[1]
+[2026-11-18 00:09:11.300] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.301] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.301] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.306] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.306] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.307] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.309] [ngap] [info] PDU session resource(s) setup for UE[12] count[1]
+[2026-11-18 00:09:11.310] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.311] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.312] [ngap] [info] PDU session resource(s) setup for UE[6] count[1]
+[2026-11-18 00:09:11.320] [ngap] [info] PDU session resource(s) setup for UE[21] count[1]
+[2026-11-18 00:09:11.322] [ngap] [info] PDU session resource(s) setup for UE[8] count[1]
+[2026-11-18 00:09:11.323] [ngap] [info] PDU session resource(s) setup for UE[14] count[1]
+[2026-11-18 00:09:11.325] [ngap] [info] PDU session resource(s) setup for UE[20] count[1]
+[2026-11-18 00:09:11.327] [ngap] [info] PDU session resource(s) setup for UE[24] count[1]
+[2026-11-18 00:09:11.327] [ngap] [info] PDU session resource(s) setup for UE[26] count[1]
+[2026-11-18 00:09:11.335] [ngap] [info] PDU session resource(s) setup for UE[18] count[1]
+[2026-11-18 00:09:11.335] [ngap] [info] PDU session resource(s) setup for UE[10] count[1]
+[2026-11-18 00:09:11.337] [ngap] [info] PDU session resource(s) setup for UE[9] count[1]
+[2026-11-18 00:09:11.347] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.348] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.348] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.352] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.353] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.358] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.359] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.362] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.363] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.363] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.363] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.364] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.365] [ngap] [info] PDU session resource(s) setup for UE[22] count[1]
+[2026-11-18 00:09:11.365] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.366] [ngap] [info] PDU session resource(s) setup for UE[17] count[1]
+[2026-11-18 00:09:11.388] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.389] [ngap] [info] PDU session resource(s) setup for UE[30] count[1]
+[2026-11-18 00:09:11.389] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.389] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.390] [ngap] [info] PDU session resource(s) setup for UE[29] count[1]
+[2026-11-18 00:09:11.390] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.390] [ngap] [info] PDU session resource(s) setup for UE[16] count[1]
+[2026-11-18 00:09:11.391] [ngap] [info] PDU session resource(s) setup for UE[34] count[1]
+[2026-11-18 00:09:11.392] [ngap] [info] PDU session resource(s) setup for UE[42] count[1]
+[2026-11-18 00:09:11.392] [ngap] [info] PDU session resource(s) setup for UE[36] count[1]
+[2026-11-18 00:09:11.394] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.395] [ngap] [info] PDU session resource(s) setup for UE[32] count[1]
+[2026-11-18 00:09:11.395] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.395] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:11.396] [ngap] [info] PDU session resource(s) setup for UE[33] count[1]
+[2026-11-18 00:09:11.416] [ngap] [info] PDU session resource(s) setup for UE[27] count[1]
+[2026-11-18 00:09:11.417] [ngap] [info] PDU session resource(s) setup for UE[31] count[1]
+[2026-11-18 00:09:11.418] [ngap] [info] PDU session resource(s) setup for UE[38] count[1]
+[2026-11-18 00:09:11.421] [ngap] [info] PDU session resource(s) setup for UE[41] count[1]
+[2026-11-18 00:09:11.424] [ngap] [info] PDU session resource(s) setup for UE[40] count[1]
+[2026-11-18 00:09:11.432] [ngap] [info] PDU session resource(s) setup for UE[44] count[1]
+[2026-11-18 00:09:11.438] [ngap] [info] PDU session resource(s) setup for UE[46] count[1]
+[2026-11-18 00:09:11.440] [ngap] [info] PDU session resource(s) setup for UE[35] count[1]
+[2026-11-18 00:09:11.442] [ngap] [info] PDU session resource(s) setup for UE[23] count[1]
+[2026-11-18 00:09:11.443] [ngap] [info] PDU session resource(s) setup for UE[48] count[1]
+[2026-11-18 00:09:11.443] [ngap] [info] PDU session resource(s) setup for UE[19] count[1]
+[2026-11-18 00:09:11.444] [ngap] [info] PDU session resource(s) setup for UE[28] count[1]
+[2026-11-18 00:09:11.445] [ngap] [info] PDU session resource(s) setup for UE[43] count[1]
+[2026-11-18 00:09:11.446] [ngap] [info] PDU session resource(s) setup for UE[47] count[1]
+[2026-11-18 00:09:11.446] [ngap] [info] PDU session resource(s) setup for UE[50] count[1]
+[2026-11-18 00:09:11.447] [ngap] [info] PDU session resource(s) setup for UE[49] count[1]
+[2026-11-18 00:09:11.447] [ngap] [info] PDU session resource(s) setup for UE[37] count[1]
+[2026-11-18 00:09:11.448] [ngap] [info] PDU session resource(s) setup for UE[45] count[1]
+[2026-11-18 00:09:11.449] [ngap] [info] PDU session resource(s) setup for UE[39] count[1]
+[2026-11-18 00:09:13.563] [rrc] [info] RRC Setup for UE[25]
+[2026-11-18 00:09:13.563] [ngap] [debug] Initial NAS message received from UE[25]
+[2026-11-18 00:09:13.595] [ngap] [debug] Initial Context Setup Request received
+[2026-11-18 00:09:13.819] [ngap] [info] PDU session resource(s) setup for UE[25] count[1]

@@ -7,6 +7,8 @@ Goal: compare virtualized network functions (VNFs) with containerized network fu
 ## Index
 
 - [Team](team.md)
+- [Testbed runbook](testbed.md) – build the S1 (VNF) and S2 (CNF/Docker) testbed, run the experiments
+- [Results](results.md) – S1 vs S2 performance report for RQ1–RQ7
 
 ## Scope
 
@@ -28,6 +30,4 @@ Goal: compare virtualized network functions (VNFs) with containerized network fu
 ## Planned docs
 
 - Architecture overview (NFV vs cloud-native 5GC)
-- Testbed setup (VNF and CNF environments)
-- Test scenarios and methodology
-- Results and conclusions
+- Scenario S3 (CNF on Kubernetes/k3s) results

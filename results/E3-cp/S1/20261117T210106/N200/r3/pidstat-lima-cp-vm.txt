@@ -1,0 +1,118 @@
+Linux 5.15.0-198-generic (lima-cp-vm) 	11/17/26 	_aarch64_	(2 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:23      112       633    0.00    0.99    0.00    0.00    0.99     1      0.00      0.00 3740136  184068   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:24      112       633    1.00    0.00    0.00    0.00    1.00     1     32.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:25      112       633    1.00    0.00    0.00    0.00    1.00     1      1.00      0.00 3740136  184132   6.18  mongod
+21:11:25      113       638    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00  135160   16184   0.54  open5gs-nrfd
+21:11:25      113       641    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  266656  159700   5.36  open5gs-scpd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:26      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+21:11:26      113       636    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00  137100   64804   2.18  open5gs-ausfd
+21:11:26      113       638    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00  135160   16184   0.54  open5gs-nrfd
+21:11:26      113       642    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 1694956  158000   5.31  open5gs-smfd
+21:11:26      113       643    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  146108   82760   2.78  open5gs-udmd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:27      112       633    3.00    0.00    0.00    0.00    3.00     1      1.00      0.00 3740136  184132   6.18  mongod
+21:11:27      113       636    1.00    1.00    0.00    0.00    2.00     1     51.00      0.00  137100   64804   2.18  open5gs-ausfd
+21:11:27      113       637    1.00    0.00    0.00    0.00    1.00     0     41.00      0.00  144412   22324   0.75  open5gs-bsfd
+21:11:27      113       641    7.00    1.00    0.00    0.00    8.00     1      2.00      0.00  266656  159700   5.36  open5gs-scpd
+21:11:27      113       642    3.00    0.00    0.00    0.00    3.00     1     99.00      0.00 1694956  158264   5.32  open5gs-smfd
+21:11:27      113       643    2.00    0.00    0.00    0.00    2.00     1     36.00      0.00  146108   83024   2.79  open5gs-udmd
+21:11:27      113      1196    1.00    0.00    0.00    0.00    1.00     0    114.00      0.00  196220   67172   2.26  open5gs-pcfd
+21:11:27      113      1197    1.00    0.00    0.00    0.00    1.00     1      1.00      0.00  173480   43092   1.45  open5gs-udrd
+21:11:27      113      1405    3.00    1.00    0.00    0.00    4.00     0   3083.00      0.00 1736784  332784  11.18  open5gs-amfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:28      112       633   29.00    1.00    0.00    0.00   30.00     1      9.00      0.00 3740136  184132   6.18  mongod
+21:11:28      113       636    3.00    1.00    0.00    0.00    4.00     1    219.00      0.00  137100   65860   2.21  open5gs-ausfd
+21:11:28      113       637    0.00    0.00    0.00    0.00    0.00     0    142.00      0.00  144412   23112   0.78  open5gs-bsfd
+21:11:28      113       641   32.00    4.00    0.00    0.00   36.00     1     35.00      0.00  266656  159964   5.37  open5gs-scpd
+21:11:28      113       642    8.00    3.00    0.00    0.00   11.00     1    702.00      0.00 1694956  161168   5.41  open5gs-smfd
+21:11:28      113       643   13.00    5.00    0.00    0.00   18.00     1    164.00      0.00  146108   83552   2.81  open5gs-udmd
+21:11:28      113      1196    7.00    1.00    0.00    0.00    8.00     0    369.00      0.00  196220   68492   2.30  open5gs-pcfd
+21:11:28      113      1197    5.00    1.00    0.00    0.00    6.00     1      5.00      0.00  173480   43092   1.45  open5gs-udrd
+21:11:28      113      1405   15.00    4.00    0.00    0.00   19.00     0    148.00      0.00 1736784  333312  11.19  open5gs-amfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:29      112       633    3.00    0.00    0.00    0.00    3.00     1      0.00      0.00 3740136  184132   6.18  mongod
+21:11:29      113       636    0.00    0.00    0.00    0.00    0.00     1     14.00      0.00  137100   65860   2.21  open5gs-ausfd
+21:11:29      113       637    0.00    0.00    0.00    0.00    0.00     0     14.00      0.00  144412   23112   0.78  open5gs-bsfd
+21:11:29      113       641    2.00    1.00    0.00    0.00    3.00     1      2.00      0.00  266656  159964   5.37  open5gs-scpd
+21:11:29      113       642    1.00    0.00    0.00    0.00    1.00     1     57.00      0.00 1694956  161432   5.42  open5gs-smfd
+21:11:29      113       643    2.00    0.00    0.00    0.00    2.00     1      1.00      0.00  146108   83552   2.81  open5gs-udmd
+21:11:29      113      1196    0.00    0.00    0.00    0.00    0.00     0     34.00      0.00  196220   68756   2.31  open5gs-pcfd
+21:11:29      113      1197    1.00    0.00    0.00    0.00    1.00     1      2.00      0.00  173480   43092   1.45  open5gs-udrd
+21:11:29      113      1405    1.00    0.00    0.00    0.00    1.00     0      7.00      0.00 1736784  333312  11.19  open5gs-amfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:31      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:32      113       641    0.99    0.00    0.00    0.00    0.99     1      0.00      0.00  266656  159964   5.37  open5gs-scpd
+21:11:32      113       642    0.00    0.99    0.00    0.00    0.99     1     15.84      0.00 1694956  161432   5.42  open5gs-smfd
+21:11:32      113      1405    0.99    0.00    0.00    0.00    0.99     0      0.00      0.00 1736784  333312  11.19  open5gs-amfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:34      112       633    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:35      113       638    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00  135160   16184   0.54  open5gs-nrfd
+21:11:35      113       642    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00 1694956  161432   5.42  open5gs-smfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:36      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+21:11:36      113       638    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00  135160   16184   0.54  open5gs-nrfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:38      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:40      112       633    0.99    0.00    0.00    0.00    0.99     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:41      112       633    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:44      112       633    0.99    0.00    0.00    0.00    0.99     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:45      112       633    1.00    0.00    0.00    0.00    1.00     1      2.00      0.00 3740136  184132   6.18  mongod
+21:11:45      113       642    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 1694956  161432   5.42  open5gs-smfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:46      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+21:11:46      113       638    0.00    1.00    0.00    0.00    1.00     0      1.00      0.00  135160   16184   0.54  open5gs-nrfd
+21:11:46      113       641    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  266656  159964   5.37  open5gs-scpd
+21:11:46      113       643    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  146108   83552   2.81  open5gs-udmd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:47      113       638    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00  135160   16184   0.54  open5gs-nrfd
+21:11:47      113       642    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00 1694956  161432   5.42  open5gs-smfd
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:48      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:49      112       633    0.00    0.99    0.00    0.00    0.99     1      0.00      0.00 3740136  184132   6.18  mongod
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:11:50      112       633    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00 3740136  184132   6.18  mongod

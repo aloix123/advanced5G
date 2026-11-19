@@ -1,0 +1,45 @@
+name: open5gs
+
+x-nf: &nf
+  image: open5gs:local
+  restart: unless-stopped
+  networks: [core]
+  volumes: ["../configs/docker:/etc/open5gs/custom:ro"]
+  depends_on: [nrf]
+
+services:
+  mongodb:
+    image: mongo:8.0
+    restart: unless-stopped
+    networks: [core]
+    volumes: ["mongo-data:/data/db"]
+
+  nrf:  { <<: *nf, depends_on: [], command: ["open5gs-nrfd",  "-c", "/etc/open5gs/custom/nrf.yaml"] }
+  scp:  { <<: *nf, command: ["open5gs-scpd",  "-c", "/etc/open5gs/custom/scp.yaml"] }
+  ausf: { <<: *nf, command: ["open5gs-ausfd", "-c", "/etc/open5gs/custom/ausf.yaml"] }
+  udm:  { <<: *nf, command: ["open5gs-udmd",  "-c", "/etc/open5gs/custom/udm.yaml"] }
+  udr:  { <<: *nf, depends_on: [nrf, mongodb], command: ["open5gs-udrd", "-c", "/etc/open5gs/custom/udr.yaml"] }
+  pcf:  { <<: *nf, depends_on: [nrf, mongodb], command: ["open5gs-pcfd", "-c", "/etc/open5gs/custom/pcf.yaml"] }
+  nssf: { <<: *nf, command: ["open5gs-nssfd", "-c", "/etc/open5gs/custom/nssf.yaml"] }
+  bsf:  { <<: *nf, command: ["open5gs-bsfd",  "-c", "/etc/open5gs/custom/bsf.yaml"] }
+  smf:  { <<: *nf, command: ["open5gs-smfd",  "-c", "/etc/open5gs/custom/smf.yaml"] }
+
+  amf:
+    <<: *nf
+    command: ["open5gs-amfd", "-c", "/etc/open5gs/custom/amf.yaml"]
+    ports: ["38412:38412/sctp"]          # N2
+
+  upf:
+    <<: *nf
+    depends_on: []
+    command: ["open5gs-upfd", "-c", "/etc/open5gs/custom/upf.yaml"]
+    cap_add: [NET_ADMIN]
+    devices: ["/dev/net/tun:/dev/net/tun"]
+    sysctls: { net.ipv4.ip_forward: 1 }
+    ports: ["2152:2152/udp"]             # N3
+
+networks:
+  core: { driver: bridge }
+
+volumes:
+  mongo-data: {}

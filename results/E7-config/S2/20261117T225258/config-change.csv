@@ -1,0 +1,4 @@
+scenario,run,apply_s,service_s,ping_tx,ping_rx,outage_s,session_alive_end
+S2,1,.504,1.030,191,191,0.11,1
+S2,2,.441,.960,189,189,0.11,1
+S2,3,.431,.957,189,189,0.11,1

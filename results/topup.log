@@ -1,0 +1,19 @@
+[00:48:49] activate S1
+[00:50:56] E4 S1 r1: 331 Mbit/s TCP
+[00:51:42] E4 S1 r2: 330 Mbit/s TCP
+[00:52:28] E4 S1 r3: 325 Mbit/s TCP
+[00:52:31] E2 settle 120s
+[00:55:54] E2 S1 idle r1 done
+[00:57:34] E2 S1 cp200 r1 done
+[00:59:05] E2 S1 up50M r1 done
+[01:00:28] E2 S1 idle r2 done
+[01:02:10] E2 S1 cp200 r2 done
+[01:03:41] E2 S1 up50M r2 done
+[01:04:53] E3 S1 N=700 r1: ues=700 sessions_ok=700 burst_s=16.709254179 tun_up=90 | 700/700 UEs completed registration, 700 PDU sessions
+[01:09:21] E3 S1 N=900 r1: ues=900 sessions_ok=400 burst_s=255.004306523 tun_up=218 | 401/456 UEs completed registration, 400 PDU sessions
+[01:09:24] activate S2
+[01:12:03] E4 S2 r1: 308 Mbit/s TCP
+[01:12:49] E4 S2 r2: 315 Mbit/s TCP
+[01:13:35] E4 S2 r3: 314 Mbit/s TCP
+wrote /Users/pawelkowalcze/Documents/Repositories/advanced5G/results/summary/summary.md
+[01:13:36] top-up finished

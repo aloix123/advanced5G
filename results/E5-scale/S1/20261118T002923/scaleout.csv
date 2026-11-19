@@ -1,0 +1,4 @@
+scenario,run,unit_ready_s,nrf_registered_s
+S1,1,9.353,9.423
+S1,2,9.070,9.145
+S1,3,8.950,9.025

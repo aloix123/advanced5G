@@ -1,0 +1,2 @@
+open5gs-ausf-1 21032
+open5gs-ausf-2 0

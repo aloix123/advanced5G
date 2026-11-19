@@ -1,0 +1,54 @@
+{
+  "scenario": "S1",
+  "host": "Apple M5 / macOS 26.6.2 / 16 GB",
+  "vmm": "limactl version 2.3.0 (vz, network lima:user-v2)",
+  "vms": [
+    {
+      "name": "ausf-vm",
+      "status": "Stopped",
+      "cpus": 1,
+      "memory": 1073741824,
+      "disk": 10737418240
+    },
+    {
+      "name": "cnf-host",
+      "status": "Stopped",
+      "cpus": 3,
+      "memory": 4294967296,
+      "disk": 32212254720
+    },
+    {
+      "name": "cp-vm",
+      "status": "Running",
+      "cpus": 2,
+      "memory": 3221225472,
+      "disk": 16106127360
+    },
+    {
+      "name": "dn-vm",
+      "status": "Running",
+      "cpus": 1,
+      "memory": 1073741824,
+      "disk": 5368709120
+    },
+    {
+      "name": "ran-vm",
+      "status": "Running",
+      "cpus": 2,
+      "memory": 2147483648,
+      "disk": 16106127360
+    },
+    {
+      "name": "upf-vm",
+      "status": "Running",
+      "cpus": 1,
+      "memory": 1073741824,
+      "disk": 10737418240
+    }
+  ],
+  "open5gs": "mongodb-org-server=8.0.38;open5gs-amf:arm64=2.8.0~jammy5;open5gs-ausf:arm64=2.8.0~jammy5;open5gs-bsf:arm64=2.8.0~jammy5;open5gs-common:arm64=2.8.0~jammy5;open5gs-nrf:arm64=2.8.0~jammy5;open5gs-nssf:arm64=2.8.0~jammy5;open5gs-pcf:arm64=2.8.0~jammy5;open5gs-scp:arm64=2.8.0~jammy5;open5gs-smf:arm64=2.8.0~jammy5;open5gs-udm:arm64=2.8.0~jammy5;open5gs-udr:arm64=2.8.0~jammy5;open5gs-upf:arm64=2.8.0~jammy5;",
+  "ueransim": "v3.3.0",
+  "docker": "n/a",
+  "guest_kernel": "5.15.0-198-generic",
+  "date": "2026-11-17T20:47:27Z"
+}

@@ -1,0 +1,12 @@
+UERANSIM v3.3.0
+[2026-11-17 22:12:04.123] [sctp] [info] Trying to establish SCTP connection... (192.168.104.1:38412)
+[2026-11-17 22:12:04.125] [sctp] [info] SCTP connection established (192.168.104.1:38412)
+[2026-11-17 22:12:04.125] [sctp] [debug] SCTP association setup ascId[207]
+[2026-11-17 22:12:04.125] [ngap] [debug] Sending NG Setup Request
+[2026-11-17 22:12:04.127] [ngap] [debug] NG Setup Response received
+[2026-11-17 22:12:04.127] [ngap] [info] NG Setup procedure is successful
+[2026-11-17 22:12:04.179] [rrc] [debug] UE[1] new signal detected
+[2026-11-17 22:12:04.180] [rrc] [info] RRC Setup for UE[1]
+[2026-11-17 22:12:04.180] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-11-17 22:12:04.197] [ngap] [debug] Initial Context Setup Request received
+[2026-11-17 22:12:04.412] [ngap] [info] PDU session resource(s) setup for UE[1] count[1]

@@ -19,15 +19,24 @@ Comparison covers resource usage, deployment and scaling time, performance (late
 
 ```
 .
-├── README.md     # this file
-└── docs/         # project documentation
-    ├── README.md # docs index, scope and comparison criteria
-    └── team.md   # team members and roles
+├── README.md          # this file
+├── architecture.md    # testbed design: research questions, scenarios, methodology
+├── docs/              # project documentation (testbed runbook, results)
+├── scripts/           # Mac-side helpers: env.sh (IPs, `vm` wrapper), create-vms.sh (Lima)
+├── common/            # ran-vm / dn-vm provisioning, UERANSIM config, subscriber provisioning
+├── vnf/               # scenario S1 (VNF): VM provisioning + Open5GS configuration
+├── cnf/               # scenario S2 (CNF): cnf-host provisioning, Dockerfile, Compose, config renderer
+├── measurements/      # experiment scripts (E1–E7), run-all.sh campaign
+├── analysis/          # summarize.py: results/ -> results/summary/summary.md
+└── results/           # raw measurement data, one directory per experiment/scenario/run
 ```
 
 ## Documentation
 
-See [docs/](docs/README.md).
+See [docs/](docs/README.md): [testbed runbook](docs/testbed.md) (how to build and run S1/S2) and
+[results](docs/results.md) (performance comparison of S1 and S2).
+
+Quick start (macOS, Apple Silicon): `brew install lima jq`, then follow [docs/testbed.md](docs/testbed.md).
 
 ## Team
 

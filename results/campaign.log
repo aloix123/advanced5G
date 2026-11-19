@@ -1,0 +1,348 @@
+[20:47:33] ===== block 1 scenario S1 =====
+[20:47:33] activate S1
+[20:47:36] E2 settle 120s
+[20:51:00] E2 S1 idle r1 done
+[20:52:27] E2 S1 cp200 r1 done
+[20:53:59] E2 S1 up50M r1 done
+[20:55:22] E2 S1 idle r2 done
+[20:56:49] E2 S1 cp200 r2 done
+[20:58:21] E2 S1 up50M r2 done
+S1,core_start,1,9.072,14.873
+S1,amf_restart,1,.116,.657
+S1,core_start,2,11.977,14.867
+S1,amf_restart,2,.106,.637
+S1,core_start,3,9.016,14.829
+S1,amf_restart,3,.100,.629
+S1,core_start,4,8.846,21.807
+S1,amf_restart,4,.133,.673
+S1,core_start,5,12.303,21.732
+S1,amf_restart,5,.109,.630
+[21:01:18] E3 S1 N=1 r1: ues=1 sessions_ok=1 burst_s=.332346030 | 1/1 UEs completed registration, 1 PDU sessions
+[21:01:33] E3 S1 N=10 r1: ues=10 sessions_ok=10 burst_s=2.685870170 | 10/10 UEs completed registration, 10 PDU sessions
+[21:01:53] E3 S1 N=50 r1: ues=50 sessions_ok=50 burst_s=2.884818077 | 50/50 UEs completed registration, 50 PDU sessions
+[21:02:16] E3 S1 N=100 r1: ues=100 sessions_ok=100 burst_s=2.891017142 | 100/100 UEs completed registration, 100 PDU sessions
+[21:02:47] E3 S1 N=200 r1: ues=200 sessions_ok=200 burst_s=17.215747835 | 200/200 UEs completed registration, 200 PDU sessions
+[21:05:34] E3 S1 N=500 r1: ues=500 sessions_ok=18 burst_s=155.001180866 | 500/500 UEs completed registration, 500 PDU sessions
+[21:05:50] E3 S1 N=1 r2: ues=1 sessions_ok=1 burst_s=.325400393 | 1/1 UEs completed registration, 1 PDU sessions
+[21:06:05] E3 S1 N=10 r2: ues=10 sessions_ok=10 burst_s=2.679987953 | 10/10 UEs completed registration, 10 PDU sessions
+[21:06:24] E3 S1 N=50 r2: ues=50 sessions_ok=50 burst_s=2.912479635 | 50/50 UEs completed registration, 50 PDU sessions
+[21:06:47] E3 S1 N=100 r2: ues=100 sessions_ok=100 burst_s=3.301708630 | 100/100 UEs completed registration, 100 PDU sessions
+[21:07:18] E3 S1 N=200 r2: ues=200 sessions_ok=200 burst_s=17.257100367 | 200/200 UEs completed registration, 200 PDU sessions
+[21:10:06] E3 S1 N=500 r2: ues=500 sessions_ok=18 burst_s=155.014489680 | 500/500 UEs completed registration, 500 PDU sessions
+[21:10:21] E3 S1 N=1 r3: ues=1 sessions_ok=1 burst_s=.329635369 | 1/1 UEs completed registration, 1 PDU sessions
+[21:10:36] E3 S1 N=10 r3: ues=10 sessions_ok=10 burst_s=.439446657 | 10/10 UEs completed registration, 10 PDU sessions
+[21:10:55] E3 S1 N=50 r3: ues=50 sessions_ok=50 burst_s=2.716978306 | 50/50 UEs completed registration, 50 PDU sessions
+[21:11:19] E3 S1 N=100 r3: ues=100 sessions_ok=100 burst_s=2.987316376 | 100/100 UEs completed registration, 100 PDU sessions
+[21:11:50] E3 S1 N=200 r3: ues=200 sessions_ok=200 burst_s=3.137012848 | 200/200 UEs completed registration, 200 PDU sessions
+[21:14:37] E3 S1 N=500 r3: ues=500 sessions_ok=18 burst_s=155.027072468 | 500/500 UEs completed registration, 500 PDU sessions
+[21:14:52] E3 S1 N=1 r4: ues=1 sessions_ok=1 burst_s=.430129728 | 1/1 UEs completed registration, 1 PDU sessions
+[21:15:08] E3 S1 N=10 r4: ues=10 sessions_ok=10 burst_s=.223992834 | 10/10 UEs completed registration, 10 PDU sessions
+[21:15:27] E3 S1 N=50 r4: ues=50 sessions_ok=50 burst_s=2.700101476 | 50/50 UEs completed registration, 50 PDU sessions
+[21:15:50] E3 S1 N=100 r4: ues=100 sessions_ok=100 burst_s=2.668127552 | 100/100 UEs completed registration, 100 PDU sessions
+[21:16:21] E3 S1 N=200 r4: ues=200 sessions_ok=200 burst_s=4.115709308 | 200/200 UEs completed registration, 200 PDU sessions
+[21:19:09] E3 S1 N=500 r4: ues=500 sessions_ok=18 burst_s=155.051047727 | 500/500 UEs completed registration, 500 PDU sessions
+[21:19:24] E3 S1 N=1 r5: ues=1 sessions_ok=1 burst_s=.319919626 | 1/1 UEs completed registration, 1 PDU sessions
+[21:19:39] E3 S1 N=10 r5: ues=10 sessions_ok=10 burst_s=2.877877120 | 10/10 UEs completed registration, 10 PDU sessions
+[21:19:58] E3 S1 N=50 r5: ues=50 sessions_ok=50 burst_s=2.664754692 | 50/50 UEs completed registration, 50 PDU sessions
+[21:20:21] E3 S1 N=100 r5: ues=100 sessions_ok=100 burst_s=2.762353005 | 100/100 UEs completed registration, 100 PDU sessions
+[21:20:53] E3 S1 N=200 r5: ues=200 sessions_ok=200 burst_s=3.344720841 | 200/200 UEs completed registration, 200 PDU sessions
+[21:23:40] E3 S1 N=500 r5: ues=500 sessions_ok=18 burst_s=155.102072514 | 500/500 UEs completed registration, 500 PDU sessions
+[21:27:18] E3 S1 N=700 r1: ues=700 sessions_ok=0 burst_s=205.031013166 | 0/0 UEs completed registration, 0 PDU sessions
+[21:31:44] E3 S1 N=900 r1: ues=900 sessions_ok=0 burst_s=255.114476281 | 0/0 UEs completed registration, 0 PDU sessions
+[21:33:23] E4 S1 r1: 504 Mbit/s TCP
+[21:34:09] E4 S1 r2: 488 Mbit/s TCP
+[21:34:54] E4 S1 r3: 517 Mbit/s TCP
+[21:35:40] E4 S1 r4: 495 Mbit/s TCP
+[21:36:26] E4 S1 r5: 517 Mbit/s TCP
+S1,1,9.317,9.386
+S1,2,9.042,9.115
+S1,3,9.186,9.255
+S1,amf_crash,1,2.074460330,2.685,284,284,0.11,1
+S1,smf_crash,1,2.133838957,2.759,281,51,24.69,0
+S1,upf_crash,1,2.102018665,14.158,285,152,14.07,1
+S1,amf_crash,2,2.038022542,2.729,284,284,0.17,1
+S1,smf_crash,2,2.219214124,2.844,280,51,24.69,0
+S1,upf_crash,2,2.180162038,14.041,285,152,14.08,1
+S1,amf_crash,3,2.259965107,2.854,284,284,0.19,1
+S1,smf_crash,3,2.098253760,2.733,281,50,24.79,0
+S1,upf_crash,3,2.051650660,14.008,284,153,13.79,1
+S1,amf_crash,4,2.217394997,2.907,283,283,0.15,1
+S1,smf_crash,4,1.981983961,2.720,281,50,24.91,0
+S1,upf_crash,4,2.144996290,13.965,284,153,13.91,1
+S1,amf_crash,5,2.094142504,2.729,284,284,0.13,1
+S1,smf_crash,5,2.026379483,2.834,282,51,24.74,0
+S1,upf_crash,5,2.125498775,13.979,284,153,13.91,1
+S1,cp-vm_poweroff,1,22.033,842,88,80.96,0
+S1,upf-vm_poweroff,1,10.869,853,750,10.88,1
+S1,cp-vm_poweroff,2,22.036,842,95,80.22,0
+S1,upf-vm_poweroff,2,11.622,849,740,11.44,1
+S1,1,.113,.645,190,190,0.16,1
+S1,2,.093,.619,189,189,0.11,1
+S1,3,.088,.608,189,189,0.19,1
+[21:55:45] ===== block 1 scenario S2 =====
+[21:55:45] activate S2
+[21:56:12] E2 settle 120s
+[21:59:35] E2 S2 idle r1 done
+[22:01:16] E2 S2 cp200 r1 done
+[22:02:47] E2 S2 up50M r1 done
+[22:04:10] E2 S2 idle r2 done
+[22:05:51] E2 S2 cp200 r2 done
+[22:07:23] E2 S2 up50M r2 done
+S2,core_start,1,1.091,15.947
+S2,vm_boot,1,9.000,22.298
+S2,amf_restart,1,.529,1.053
+S2,core_start,2,1.224,1.750
+S2,vm_boot,2,8.858,15.243
+S2,amf_restart,2,.469,1.003
+S2,core_start,3,1.035,15.849
+S2,vm_boot,3,8.953,22.290
+S2,amf_restart,3,.519,1.046
+S2,core_start,4,1.062,15.787
+S2,vm_boot,4,8.913,15.273
+S2,amf_restart,4,.439,.989
+S2,core_start,5,1.044,15.858
+S2,vm_boot,5,8.819,15.273
+S2,amf_restart,5,.515,10.662
+[22:12:12] E3 S2 N=1 r1: ues=1 sessions_ok=1 burst_s=.316114431 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[22:12:27] E3 S2 N=10 r1: ues=10 sessions_ok=10 burst_s=2.817877409 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[22:12:46] E3 S2 N=50 r1: ues=50 sessions_ok=50 burst_s=2.808102446 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[22:13:09] E3 S2 N=100 r1: ues=100 sessions_ok=100 burst_s=2.823296628 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[22:14:41] E3 S2 N=200 r1: ues=200 sessions_ok=0 burst_s=80.014411208 tun_up=0 | 0/0 UEs completed registration, 0 PDU sessions
+[22:17:28] E3 S2 N=500 r1: ues=500 sessions_ok=499 burst_s=155.057923187 tun_up=18 | 499/504 UEs completed registration, 499 PDU sessions
+[22:17:43] E3 S2 N=1 r2: ues=1 sessions_ok=1 burst_s=.323501997 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[22:17:59] E3 S2 N=10 r2: ues=10 sessions_ok=10 burst_s=.105158605 tun_up=7 | 10/10 UEs completed registration, 10 PDU sessions
+[22:18:18] E3 S2 N=50 r2: ues=50 sessions_ok=50 burst_s=2.892883502 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[22:18:41] E3 S2 N=100 r2: ues=100 sessions_ok=100 burst_s=2.972965888 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[22:19:12] E3 S2 N=200 r2: ues=200 sessions_ok=200 burst_s=18.445204773 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[22:20:09] E3 S2 N=500 r2: ues=500 sessions_ok=500 burst_s=7.698264175 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[22:20:24] E3 S2 N=1 r3: ues=1 sessions_ok=1 burst_s=.333273618 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[22:20:39] E3 S2 N=10 r3: ues=10 sessions_ok=10 burst_s=.212112742 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[22:20:58] E3 S2 N=50 r3: ues=50 sessions_ok=50 burst_s=2.902680109 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[22:21:21] E3 S2 N=100 r3: ues=100 sessions_ok=100 burst_s=2.994146887 tun_up=99 | 100/100 UEs completed registration, 100 PDU sessions
+[22:21:53] E3 S2 N=200 r3: ues=200 sessions_ok=200 burst_s=3.159261187 tun_up=161 | 200/200 UEs completed registration, 200 PDU sessions
+[22:22:49] E3 S2 N=500 r3: ues=500 sessions_ok=500 burst_s=24.648213826 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[22:23:04] E3 S2 N=1 r4: ues=1 sessions_ok=1 burst_s=.322750043 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[22:23:19] E3 S2 N=10 r4: ues=10 sessions_ok=10 burst_s=2.833855101 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[22:23:39] E3 S2 N=50 r4: ues=50 sessions_ok=50 burst_s=2.700036978 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[22:24:02] E3 S2 N=100 r4: ues=100 sessions_ok=100 burst_s=2.745879097 tun_up=87 | 100/100 UEs completed registration, 100 PDU sessions
+[22:24:33] E3 S2 N=200 r4: ues=200 sessions_ok=200 burst_s=2.963022359 tun_up=168 | 200/200 UEs completed registration, 200 PDU sessions
+[22:25:30] E3 S2 N=500 r4: ues=500 sessions_ok=500 burst_s=26.728224972 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[22:25:45] E3 S2 N=1 r5: ues=1 sessions_ok=1 burst_s=.328254071 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[22:26:00] E3 S2 N=10 r5: ues=10 sessions_ok=10 burst_s=2.816146111 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[22:26:19] E3 S2 N=50 r5: ues=50 sessions_ok=50 burst_s=2.816976853 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[22:26:42] E3 S2 N=100 r5: ues=100 sessions_ok=100 burst_s=2.845776998 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[22:27:14] E3 S2 N=200 r5: ues=200 sessions_ok=200 burst_s=18.407394390 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[22:28:10] E3 S2 N=500 r5: ues=500 sessions_ok=500 burst_s=24.526210108 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[22:31:50] E3 S2 N=700 r1: ues=700 sessions_ok=687 burst_s=205.047386421 tun_up=215 | 698/700 UEs completed registration, 688 PDU sessions
+[22:36:18] E3 S2 N=900 r1: ues=900 sessions_ok=400 burst_s=255.042522774 tun_up=218 | 400/405 UEs completed registration, 400 PDU sessions
+[22:37:54] E4 S2 r1: 355 Mbit/s TCP
+[22:38:40] E4 S2 r2: 345 Mbit/s TCP
+[22:39:26] E4 S2 r3: 356 Mbit/s TCP
+[22:40:11] E4 S2 r4: 344 Mbit/s TCP
+[22:40:57] E4 S2 r5: 362 Mbit/s TCP
+S2,1,.203,.325
+S2,2,.197,.314
+S2,3,.203,.327
+only 0/1 UE sessions up
+[2026-11-17 22:41:35.200] [nas] [error] Initial Registration failed [PAYLOAD_NOT_FORWARDED]
+[2026-11-17 22:41:35.200] [nas] [debug] Handling Registration Reject abnormal case
+[2026-11-17 22:41:35.200] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[22:41:36] E6: no session
+only 0/1 UE sessions up
+[2026-11-17 22:41:47.192] [nas] [error] Initial Registration failed [PAYLOAD_NOT_FORWARDED]
+[2026-11-17 22:41:47.192] [nas] [debug] Handling Registration Reject abnormal case
+[2026-11-17 22:41:47.192] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[22:41:48] E6: no session
+only 0/1 UE sessions up
+[2026-11-17 22:41:59.219] [nas] [error] Initial Registration failed [PAYLOAD_NOT_FORWARDED]
+[2026-11-17 22:41:59.219] [nas] [debug] Handling Registration Reject abnormal case
+[2026-11-17 22:41:59.219] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[22:42:00] E6: no session
+only 0/1 UE sessions up
+[2026-11-17 22:42:11.183] [nas] [error] Initial Registration failed [PAYLOAD_NOT_FORWARDED]
+[2026-11-17 22:42:11.183] [nas] [debug] Handling Registration Reject abnormal case
+[2026-11-17 22:42:11.184] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[22:42:12] E6: no session
+S2,smf_crash,2,.210880871,.885,281,33,26.64,0
+S2,upf_crash,2,.254497831,12.236,286,171,12.17,1
+S2,amf_crash,3,.300105725,.934,284,284,0.11,1
+S2,smf_crash,3,.208766457,.830,279,32,26.72,0
+S2,upf_crash,3,.254239016,9.648,285,195,9.56,1
+S2,amf_crash,4,.272689747,.938,284,284,0.12,1
+S2,smf_crash,4,.207692665,.878,281,32,26.73,0
+S2,upf_crash,4,.249733330,12.111,285,171,12.07,1
+S2,amf_crash,5,.254501732,.863,283,283,0.11,1
+S2,smf_crash,5,.209187120,.829,281,33,26.63,0
+S2,upf_crash,5,.274744522,12.169,285,171,12.05,1
+S2,cnf-host_poweroff,1,22.068,842,30,86.91,0
+S2,cnf-host_poweroff,2,22.160,843,30,86.92,0
+S2,1,.504,1.030,191,191,0.11,1
+S2,2,.441,.960,189,189,0.11,1
+S2,3,.431,.957,189,189,0.11,1
+[22:54:29] ===== block 2 scenario S2 =====
+[22:54:29] activate S2
+[22:54:33] E2 settle 120s
+[22:57:57] E2 S2 idle r1 done
+[22:59:37] E2 S2 cp200 r1 done
+[23:01:09] E2 S2 up50M r1 done
+[23:02:32] E2 S2 idle r2 done
+[23:03:58] E2 S2 cp200 r2 done
+[23:05:30] E2 S2 up50M r2 done
+S2,core_start,1,1.168,15.981
+S2,vm_boot,1,8.882,15.284
+S2,amf_restart,1,.472,1.012
+S2,core_start,2,1.172,15.912
+S2,vm_boot,2,8.987,15.223
+S2,amf_restart,2,.456,1.011
+S2,core_start,3,1.128,15.936
+S2,vm_boot,3,8.918,22.353
+S2,amf_restart,3,.432,.965
+S2,core_start,4,1.000,15.820
+S2,vm_boot,4,8.937,22.337
+S2,amf_restart,4,.440,.966
+S2,core_start,5,1.029,1.578
+S2,vm_boot,5,8.820,22.324
+S2,amf_restart,5,.486,1.012
+[23:10:16] E3 S2 N=1 r1: ues=1 sessions_ok=1 burst_s=.325521984 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[23:10:31] E3 S2 N=10 r1: ues=10 sessions_ok=10 burst_s=2.599388305 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[23:10:50] E3 S2 N=50 r1: ues=50 sessions_ok=50 burst_s=.312911846 tun_up=16 | 50/50 UEs completed registration, 50 PDU sessions
+[23:11:14] E3 S2 N=100 r1: ues=100 sessions_ok=100 burst_s=2.912032891 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[23:11:45] E3 S2 N=200 r1: ues=200 sessions_ok=200 burst_s=3.340320486 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[23:12:41] E3 S2 N=500 r1: ues=500 sessions_ok=500 burst_s=23.253291201 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:12:56] E3 S2 N=1 r2: ues=1 sessions_ok=1 burst_s=.328882515 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[23:13:12] E3 S2 N=10 r2: ues=10 sessions_ok=10 burst_s=2.682807993 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[23:13:31] E3 S2 N=50 r2: ues=50 sessions_ok=50 burst_s=.424234670 tun_up=17 | 50/50 UEs completed registration, 50 PDU sessions
+[23:13:54] E3 S2 N=100 r2: ues=100 sessions_ok=100 burst_s=2.817946476 tun_up=99 | 100/100 UEs completed registration, 100 PDU sessions
+[23:14:25] E3 S2 N=200 r2: ues=200 sessions_ok=200 burst_s=3.280095465 tun_up=184 | 200/200 UEs completed registration, 200 PDU sessions
+[23:15:22] E3 S2 N=500 r2: ues=500 sessions_ok=500 burst_s=22.513498893 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:15:37] E3 S2 N=1 r3: ues=1 sessions_ok=1 burst_s=.328327914 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[23:15:52] E3 S2 N=10 r3: ues=10 sessions_ok=10 burst_s=.105475631 tun_up=2 | 10/10 UEs completed registration, 10 PDU sessions
+[23:16:11] E3 S2 N=50 r3: ues=50 sessions_ok=50 burst_s=2.842651000 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[23:16:35] E3 S2 N=100 r3: ues=100 sessions_ok=100 burst_s=2.888421920 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[23:17:06] E3 S2 N=200 r3: ues=200 sessions_ok=200 burst_s=2.857784851 tun_up=175 | 200/200 UEs completed registration, 200 PDU sessions
+[23:18:02] E3 S2 N=500 r3: ues=500 sessions_ok=500 burst_s=24.524330324 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:18:18] E3 S2 N=1 r4: ues=1 sessions_ok=1 burst_s=.324283118 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[23:18:33] E3 S2 N=10 r4: ues=10 sessions_ok=10 burst_s=2.815640217 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[23:18:52] E3 S2 N=50 r4: ues=50 sessions_ok=50 burst_s=2.694690489 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[23:19:15] E3 S2 N=100 r4: ues=100 sessions_ok=100 burst_s=2.648785598 tun_up=99 | 100/100 UEs completed registration, 100 PDU sessions
+[23:19:47] E3 S2 N=200 r4: ues=200 sessions_ok=200 burst_s=4.675765296 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[23:20:43] E3 S2 N=500 r4: ues=500 sessions_ok=500 burst_s=7.429373478 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:20:58] E3 S2 N=1 r5: ues=1 sessions_ok=1 burst_s=.330246481 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[23:21:13] E3 S2 N=10 r5: ues=10 sessions_ok=10 burst_s=.105744149 tun_up=3 | 10/10 UEs completed registration, 10 PDU sessions
+[23:21:32] E3 S2 N=50 r5: ues=50 sessions_ok=50 burst_s=2.635223708 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[23:21:56] E3 S2 N=100 r5: ues=100 sessions_ok=100 burst_s=2.717470654 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[23:22:34] E3 S2 N=200 r5: ues=200 sessions_ok=200 burst_s=26.375806469 tun_up=198 | 200/200 UEs completed registration, 200 PDU sessions
+[23:23:31] E3 S2 N=500 r5: ues=500 sessions_ok=500 burst_s=26.216075676 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:24:46] E3 S2 N=700 r1: ues=700 sessions_ok=700 burst_s=28.371612893 tun_up=214 | 700/701 UEs completed registration, 700 PDU sessions
+[23:29:13] E3 S2 N=900 r1: ues=900 sessions_ok=500 burst_s=255.017978851 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[23:30:49] E4 S2 r1: 338 Mbit/s TCP
+[23:31:35] E4 S2 r2: 348 Mbit/s TCP
+[23:32:21] E4 S2 r3: 357 Mbit/s TCP
+[23:33:07] E4 S2 r4: 350 Mbit/s TCP
+[23:33:53] E4 S2 r5: 338 Mbit/s TCP
+S2,1,.196,.322
+S2,2,.224,.335
+S2,3,.208,.330
+S2,amf_crash,1,.281859254,.896,284,284,0.11,1
+S2,smf_crash,1,.278452453,.944,280,33,26.65,0
+S2,upf_crash,1,.254453411,12.324,285,169,12.27,1
+S2,amf_crash,2,.251496260,.902,284,283,0.11,1
+S2,smf_crash,2,.206308079,.896,280,33,26.63,0
+S2,upf_crash,2,.206004307,12.139,286,172,12.07,1
+S2,amf_crash,3,.275888277,.934,284,283,0.11,1
+S2,smf_crash,3,.234074683,.853,281,33,26.62,0
+S2,upf_crash,3,.280837772,12.145,285,171,12.05,1
+S2,amf_crash,4,.252046104,.915,284,284,0.11,1
+S2,smf_crash,4,.208486397,.833,280,33,26.65,0
+S2,upf_crash,4,.256712164,9.622,285,195,9.54,1
+S2,amf_crash,5,.276085536,.936,283,283,0.11,1
+S2,smf_crash,5,.230319220,.891,280,33,26.62,0
+S2,upf_crash,5,.256395081,12.183,285,170,12.17,1
+S2,cnf-host_poweroff,1,24.560,843,30,86.91,0
+S2,cnf-host_poweroff,2,10.573,839,30,86.94,0
+S2,1,.502,1.031,190,190,0.11,1
+S2,2,.462,.997,189,189,0.12,1
+S2,3,.426,.949,190,190,0.11,1
+[23:49:15] ===== block 2 scenario S1 =====
+[23:49:15] activate S1
+[23:49:32] E2 settle 120s
+[23:52:55] E2 S1 idle r1 done
+[23:54:37] E2 S1 cp200 r1 done
+[23:56:08] E2 S1 up50M r1 done
+[23:57:32] E2 S1 idle r2 done
+[23:58:58] E2 S1 cp200 r2 done
+[00:00:30] E2 S1 up50M r2 done
+S1,core_start,1,8.913,10.671
+S1,amf_restart,1,.108,.663
+S1,core_start,2,8.949,22.425
+S1,amf_restart,2,.107,.630
+S1,core_start,3,11.931,15.277
+S1,amf_restart,3,.103,.647
+S1,core_start,4,8.998,22.264
+S1,amf_restart,4,.104,.644
+S1,core_start,5,8.961,17.765
+S1,amf_restart,5,.097,.633
+[00:03:27] E3 S1 N=1 r1: ues=1 sessions_ok=1 burst_s=.327869184 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[00:03:42] E3 S1 N=10 r1: ues=10 sessions_ok=10 burst_s=2.814343055 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[00:04:01] E3 S1 N=50 r1: ues=50 sessions_ok=50 burst_s=.442350710 tun_up=14 | 50/50 UEs completed registration, 50 PDU sessions
+[00:04:25] E3 S1 N=100 r1: ues=100 sessions_ok=100 burst_s=2.876058407 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[00:04:56] E3 S1 N=200 r1: ues=200 sessions_ok=200 burst_s=3.373120469 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[00:05:52] E3 S1 N=500 r1: ues=500 sessions_ok=500 burst_s=26.406394765 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[00:06:07] E3 S1 N=1 r2: ues=1 sessions_ok=1 burst_s=.352001252 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[00:06:23] E3 S1 N=10 r2: ues=10 sessions_ok=10 burst_s=.323200389 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[00:06:42] E3 S1 N=50 r2: ues=50 sessions_ok=50 burst_s=2.628374308 tun_up=49 | 50/50 UEs completed registration, 50 PDU sessions
+[00:07:05] E3 S1 N=100 r2: ues=100 sessions_ok=100 burst_s=2.845348184 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[00:07:36] E3 S1 N=200 r2: ues=200 sessions_ok=200 burst_s=2.759948759 tun_up=160 | 200/200 UEs completed registration, 200 PDU sessions
+[00:08:33] E3 S1 N=500 r2: ues=500 sessions_ok=500 burst_s=25.461585424 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[00:08:48] E3 S1 N=1 r3: ues=1 sessions_ok=1 burst_s=.328612121 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[00:09:03] E3 S1 N=10 r3: ues=10 sessions_ok=10 burst_s=2.615536683 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[00:09:22] E3 S1 N=50 r3: ues=50 sessions_ok=50 burst_s=2.811759815 tun_up=49 | 50/50 UEs completed registration, 50 PDU sessions
+[00:09:46] E3 S1 N=100 r3: ues=100 sessions_ok=100 burst_s=.922630139 tun_up=27 | 100/100 UEs completed registration, 100 PDU sessions
+[00:10:17] E3 S1 N=200 r3: ues=200 sessions_ok=200 burst_s=18.441866699 tun_up=199 | 200/200 UEs completed registration, 200 PDU sessions
+[00:11:13] E3 S1 N=500 r3: ues=500 sessions_ok=500 burst_s=8.497190612 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[00:11:29] E3 S1 N=1 r4: ues=1 sessions_ok=1 burst_s=.324761892 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[00:11:44] E3 S1 N=10 r4: ues=10 sessions_ok=10 burst_s=.442597867 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[00:12:03] E3 S1 N=50 r4: ues=50 sessions_ok=50 burst_s=2.811803006 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[00:12:26] E3 S1 N=100 r4: ues=100 sessions_ok=100 burst_s=2.971519758 tun_up=97 | 100/100 UEs completed registration, 100 PDU sessions
+[00:12:58] E3 S1 N=200 r4: ues=200 sessions_ok=200 burst_s=18.492886431 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[00:13:54] E3 S1 N=500 r4: ues=500 sessions_ok=500 burst_s=25.037428770 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[00:14:09] E3 S1 N=1 r5: ues=1 sessions_ok=1 burst_s=.326733289 tun_up=1 | 1/1 UEs completed registration, 1 PDU sessions
+[00:14:25] E3 S1 N=10 r5: ues=10 sessions_ok=10 burst_s=2.628625176 tun_up=10 | 10/10 UEs completed registration, 10 PDU sessions
+[00:14:44] E3 S1 N=50 r5: ues=50 sessions_ok=50 burst_s=2.731841382 tun_up=50 | 50/50 UEs completed registration, 50 PDU sessions
+[00:15:07] E3 S1 N=100 r5: ues=100 sessions_ok=100 burst_s=2.708243922 tun_up=100 | 100/100 UEs completed registration, 100 PDU sessions
+[00:15:38] E3 S1 N=200 r5: ues=200 sessions_ok=200 burst_s=3.190780003 tun_up=200 | 200/200 UEs completed registration, 200 PDU sessions
+[00:16:35] E3 S1 N=500 r5: ues=500 sessions_ok=500 burst_s=9.721379684 tun_up=18 | 500/500 UEs completed registration, 500 PDU sessions
+[00:20:15] E3 S1 N=700 r1: ues=700 sessions_ok=687 burst_s=205.080243520 tun_up=203 | 849/921 UEs completed registration, 687 PDU sessions
+[00:24:42] E3 S1 N=900 r1: ues=900 sessions_ok=500 burst_s=255.096600281 tun_up=18 | 500/525 UEs completed registration, 500 PDU sessions
+[00:26:18] E4 S1 r1: 313 Mbit/s TCP
+[00:27:04] E4 S1 r2: 326 Mbit/s TCP
+[00:27:50] E4 S1 r3: 361 Mbit/s TCP
+[00:28:36] E4 S1 r4: 349 Mbit/s TCP
+[00:29:22] E4 S1 r5: 315 Mbit/s TCP
+S1,1,9.353,9.423
+S1,2,9.070,9.145
+S1,3,8.950,9.025
+S1,amf_crash,1,2.197227005,2.856,284,284,0.11,1
+S1,smf_crash,1,2.171072444,2.840,280,51,24.72,0
+S1,upf_crash,1,2.169888960,14.142,284,152,14.02,1
+S1,amf_crash,2,2.110966924,2.783,283,283,0.11,1
+S1,smf_crash,2,2.270208199,2.879,281,52,24.63,0
+S1,upf_crash,2,2.172537139,14.176,285,152,14.13,1
+S1,amf_crash,3,2.140486846,2.761,284,284,0.11,1
+S1,smf_crash,3,2.060855588,2.684,280,50,24.83,0
+S1,upf_crash,3,2.263149220,14.028,285,154,13.89,1
+S1,amf_crash,4,2.187155151,2.837,283,283,0.11,1
+S1,smf_crash,4,2.170003855,2.787,281,51,24.71,0
+S1,upf_crash,4,2.126073717,14.128,285,153,14.01,1
+S1,amf_crash,5,2.021251352,2.708,284,284,0.11,1
+S1,smf_crash,5,2.249565231,2.918,280,52,24.60,0
+S1,upf_crash,5,2.259799219,14.286,285,151,14.18,1
+S1,cp-vm_poweroff,1,22.144,841,90,80.72,0
+S1,upf-vm_poweroff,1,11.029,851,747,11.01,1
+S1,cp-vm_poweroff,2,15.070,839,94,80.28,0
+S1,upf-vm_poweroff,2,11.617,850,741,11.54,1
+S1,1,.121,.656,189,189,0.14,1
+S1,2,.105,.638,189,189,0.11,1
+S1,3,.099,.646,189,189,0.11,1
+wrote /Users/pawelkowalcze/Documents/Repositories/advanced5G/results/summary/summary.md
+[00:48:45] campaign finished

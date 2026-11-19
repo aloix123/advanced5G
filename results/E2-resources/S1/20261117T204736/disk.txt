@@ -1,0 +1,76 @@
+== Mac-side allocated VM disk (du -k ~/.lima/<vm>/disk, sparse file)
+cp-vm 3161660 KB
+upf-vm 2110524 KB
+== df -m / (cp-vm)
+Filesystem     1M-blocks  Used Available Use% Mounted on
+/dev/vda1          14710  3189     11506  22% /
+== df -m / (upf-vm)
+Filesystem     1M-blocks  Used Available Use% Mounted on
+/dev/vda1           9749  1953      7780  21% /
+== installed packages (cp-vm), KB
+85	libtalloc2
+	mongodb
+	mongodb-10gen
+	mongodb-10gen-enterprise
+	mongodb-10gen-unstable
+	mongodb-10gen-unstable-enterprise
+	mongodb-10gen-unstable-enterprise-mongos
+	mongodb-10gen-unstable-enterprise-server
+	mongodb-10gen-unstable-enterprise-shell
+	mongodb-10gen-unstable-enterprise-tools
+	mongodb-10gen-unstable-mongos
+	mongodb-10gen-unstable-server
+	mongodb-10gen-unstable-shell
+	mongodb-10gen-unstable-tools
+	mongodb-clients
+	mongodb-database-tools
+	mongodb-dev
+	mongodb-enterprise
+	mongodb-enterprise-database-tools-extra
+	mongodb-enterprise-mongos
+	mongodb-enterprise-server
+	mongodb-enterprise-shell
+	mongodb-enterprise-tools
+	mongodb-enterprise-tools-unstable
+	mongodb-enterprise-unstable
+	mongodb-enterprise-unstable-database-tools-extra
+	mongodb-enterprise-unstable-mongos
+	mongodb-enterprise-unstable-server
+	mongodb-enterprise-unstable-shell
+	mongodb-enterprise-unstable-tools
+288085	mongodb-mongosh
+	mongodb-nightly
+8	mongodb-org
+13	mongodb-org-database
+27	mongodb-org-database-tools-extra
+162466	mongodb-org-mongos
+207047	mongodb-org-server
+12	mongodb-org-shell
+8	mongodb-org-tools
+	mongodb-org-tools-unstable
+	mongodb-org-unstable
+	mongodb-org-unstable-database-tools-extra
+	mongodb-org-unstable-mongos
+	mongodb-org-unstable-server
+	mongodb-org-unstable-shell
+	mongodb-org-unstable-tools
+	mongodb-server
+	mongodb-shell
+	mongodb-stable
+	mongodb18-10gen
+	mongodb20-10gen
+595	open5gs-amf
+98	open5gs-ausf
+82	open5gs-bsf
+20293	open5gs-common
+108	open5gs-nrf
+83	open5gs-nssf
+169	open5gs-pcf
+91	open5gs-scp
+648	open5gs-smf
+155	open5gs-udm
+94	open5gs-udr
+== installed packages (upf-vm), KB
+85	libtalloc2
+20293	open5gs-common
+130	open5gs-upf

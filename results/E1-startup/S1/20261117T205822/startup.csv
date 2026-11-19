@@ -1,0 +1,11 @@
+scenario,variant,run,cmd_s,service_s
+S1,core_start,1,9.072,14.873
+S1,amf_restart,1,.116,.657
+S1,core_start,2,11.977,14.867
+S1,amf_restart,2,.106,.637
+S1,core_start,3,9.016,14.829
+S1,amf_restart,3,.100,.629
+S1,core_start,4,8.846,21.807
+S1,amf_restart,4,.133,.673
+S1,core_start,5,12.303,21.732
+S1,amf_restart,5,.109,.630

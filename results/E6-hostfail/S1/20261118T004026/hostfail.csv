@@ -1,0 +1,5 @@
+scenario,fault,run,service_s,ping_tx,ping_rx,outage_s,session_alive_end
+S1,cp-vm_poweroff,1,22.144,841,90,80.72,0
+S1,upf-vm_poweroff,1,11.029,851,747,11.01,1
+S1,cp-vm_poweroff,2,15.070,839,94,80.28,0
+S1,upf-vm_poweroff,2,11.617,850,741,11.54,1

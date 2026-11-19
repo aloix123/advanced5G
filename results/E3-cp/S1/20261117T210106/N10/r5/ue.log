@@ -1,0 +1,291 @@
+UERANSIM v3.3.0
+[2026-11-17 21:19:31.684] [999700000000008|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.685] [999700000000004|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.685] [999700000000005|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.685] [999700000000009|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.685] [999700000000002|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.686] [999700000000006|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.686] [999700000000001|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.686] [999700000000009|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.686] [999700000000007|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.686] [999700000000010|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.686] [999700000000009|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.686] [999700000000009|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.686] [999700000000009|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.686] [999700000000009|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.686] [999700000000009|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.687] [999700000000009|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.687] [999700000000009|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.688] [999700000000009|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.688] [999700000000009|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.688] [999700000000005|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.688] [999700000000009|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.688] [999700000000009|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.688] [999700000000009|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.688] [999700000000004|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.688] [999700000000004|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.688] [999700000000004|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.688] [999700000000004|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.688] [999700000000004|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.688] [999700000000004|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.688] [999700000000004|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.688] [999700000000004|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.688] [999700000000004|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.688] [999700000000004|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.688] [999700000000003|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.688] [999700000000002|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.688] [999700000000001|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.688] [999700000000001|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.688] [999700000000006|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.689] [999700000000001|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.689] [999700000000001|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.689] [999700000000001|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.689] [999700000000001|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.691] [999700000000001|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.691] [999700000000001|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.692] [999700000000001|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.692] [999700000000003|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.692] [999700000000005|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.692] [999700000000005|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.692] [999700000000005|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.692] [999700000000005|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.692] [999700000000005|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.692] [999700000000010|nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+[2026-11-17 21:19:31.692] [999700000000010|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.695] [999700000000010|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.696] [999700000000001|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.696] [999700000000005|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.696] [999700000000005|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.696] [999700000000005|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.696] [999700000000005|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.696] [999700000000006|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.696] [999700000000002|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.696] [999700000000002|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.696] [999700000000002|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.696] [999700000000002|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.696] [999700000000009|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.696] [999700000000009|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.696] [999700000000009|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.696] [999700000000003|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.696] [999700000000004|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.696] [999700000000004|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.696] [999700000000004|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.696] [999700000000003|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.696] [999700000000003|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.696] [999700000000003|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.696] [999700000000003|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000002|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.697] [999700000000002|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.697] [999700000000002|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.697] [999700000000003|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.697] [999700000000003|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.697] [999700000000003|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.697] [999700000000003|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.697] [999700000000010|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.697] [999700000000010|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000010|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000010|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.697] [999700000000010|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.697] [999700000000007|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.697] [999700000000010|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.697] [999700000000010|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.697] [999700000000006|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.697] [999700000000006|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.697] [999700000000006|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000006|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000005|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.697] [999700000000005|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.697] [999700000000008|rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+[2026-11-17 21:19:31.697] [999700000000007|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.697] [999700000000008|nas] [info] Selected plmn[999/70]
+[2026-11-17 21:19:31.697] [999700000000008|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:31.697] [999700000000008|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:31.697] [999700000000008|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.697] [999700000000008|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:31.703] [999700000000005|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.703] [999700000000009|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.703] [999700000000009|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.704] [999700000000001|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.704] [999700000000001|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000001|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000008|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.704] [999700000000008|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.704] [999700000000010|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.704] [999700000000010|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000008|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.704] [999700000000010|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000006|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.704] [999700000000006|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:31.704] [999700000000006|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.704] [999700000000006|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:31.704] [999700000000003|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.704] [999700000000003|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000003|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000008|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:31.704] [999700000000006|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.704] [999700000000006|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000006|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000008|rrc] [info] RRC connection established
+[2026-11-17 21:19:31.704] [999700000000008|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000008|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:31.704] [999700000000004|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.704] [999700000000004|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.704] [999700000000004|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.714] [999700000000009|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.714] [999700000000009|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.714] [999700000000009|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.714] [999700000000009|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.714] [999700000000009|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.715] [999700000000009|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.716] [999700000000001|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.716] [999700000000001|nas] [debug] Received SQN [0000000004E1]
+[2026-11-17 21:19:31.716] [999700000000001|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.716] [999700000000002|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.716] [999700000000002|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.716] [999700000000002|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.717] [999700000000005|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.717] [999700000000005|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.717] [999700000000005|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.717] [999700000000009|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.722] [999700000000004|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.722] [999700000000004|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.726] [999700000000002|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.726] [999700000000002|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.726] [999700000000001|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.726] [999700000000001|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.726] [999700000000005|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.726] [999700000000005|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.726] [999700000000010|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.726] [999700000000010|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.726] [999700000000010|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.726] [999700000000003|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.726] [999700000000003|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.726] [999700000000003|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.728] [999700000000009|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.728] [999700000000009|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.734] [999700000000010|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.734] [999700000000006|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.734] [999700000000006|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.734] [999700000000006|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.734] [999700000000010|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.734] [999700000000003|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.734] [999700000000003|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.734] [999700000000008|nas] [debug] Authentication Request received
+[2026-11-17 21:19:31.734] [999700000000008|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:31.734] [999700000000008|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:31.737] [999700000000009|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.13.121] is up.
+[2026-11-17 21:19:31.738] [999700000000004|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.738] [999700000000004|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.738] [999700000000004|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.738] [999700000000004|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.738] [999700000000004|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.738] [999700000000004|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.738] [999700000000002|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.738] [999700000000002|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.738] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.738] [999700000000002|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.738] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.738] [999700000000002|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.741] [999700000000001|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.741] [999700000000001|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.741] [999700000000001|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.741] [999700000000001|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.741] [999700000000001|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.743] [999700000000001|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.743] [999700000000005|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.743] [999700000000005|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.743] [999700000000005|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.743] [999700000000005|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.743] [999700000000005|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.744] [999700000000006|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.744] [999700000000006|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.744] [999700000000002|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.744] [999700000000004|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.744] [999700000000005|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.745] [999700000000008|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:31.745] [999700000000008|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:31.745] [999700000000001|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.745] [999700000000005|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.751] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.751] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.753] [999700000000004|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.753] [999700000000004|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.757] [999700000000010|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.757] [999700000000010|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.757] [999700000000010|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.757] [999700000000010|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.757] [999700000000010|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.758] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.13.123] is up.
+[2026-11-17 21:19:31.758] [999700000000010|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.759] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.759] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.759] [999700000000003|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.759] [999700000000003|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.759] [999700000000003|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.759] [999700000000003|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.759] [999700000000003|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.765] [999700000000003|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.766] [999700000000005|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.766] [999700000000005|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.767] [999700000000008|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.767] [999700000000008|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.767] [999700000000008|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.767] [999700000000008|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.767] [999700000000008|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.770] [999700000000004|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun2, 10.45.13.122] is up.
+[2026-11-17 21:19:31.774] [999700000000006|nas] [debug] Registration accept received
+[2026-11-17 21:19:31.774] [999700000000006|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:31.774] [999700000000006|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:31.774] [999700000000006|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:31.774] [999700000000006|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:31.775] [999700000000008|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.776] [999700000000006|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:31.777] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun3, 10.45.13.124] is up.
+[2026-11-17 21:19:31.782] [999700000000005|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun4, 10.45.13.125] is up.
+[2026-11-17 21:19:31.966] [999700000000010|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.967] [999700000000003|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.967] [999700000000008|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.968] [999700000000006|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:31.985] [999700000000008|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.985] [999700000000008|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.986] [999700000000006|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.986] [999700000000006|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.992] [999700000000003|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.992] [999700000000003|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:31.992] [999700000000010|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:31.992] [999700000000010|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:32.000] [999700000000008|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun5, 10.45.13.128] is up.
+[2026-11-17 21:19:32.004] [999700000000006|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun6, 10.45.13.129] is up.
+[2026-11-17 21:19:32.012] [999700000000010|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun7, 10.45.13.126] is up.
+[2026-11-17 21:19:32.019] [999700000000003|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun8, 10.45.13.127] is up.
+[2026-11-17 21:19:34.185] [999700000000007|rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+[2026-11-17 21:19:34.185] [999700000000007|nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+[2026-11-17 21:19:34.185] [999700000000007|nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:34.185] [999700000000007|nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+[2026-11-17 21:19:34.186] [999700000000007|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:34.186] [999700000000007|nas] [debug] Sending Initial Registration
+[2026-11-17 21:19:34.186] [999700000000007|nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+[2026-11-17 21:19:34.186] [999700000000007|rrc] [debug] Sending RRC Setup Request
+[2026-11-17 21:19:34.187] [999700000000007|rrc] [info] RRC connection established
+[2026-11-17 21:19:34.187] [999700000000007|rrc] [info] UE switches to state [RRC-CONNECTED]
+[2026-11-17 21:19:34.187] [999700000000007|nas] [info] UE switches to state [CM-CONNECTED]
+[2026-11-17 21:19:34.199] [999700000000007|nas] [debug] Authentication Request received
+[2026-11-17 21:19:34.199] [999700000000007|nas] [debug] Received SQN [000000000361]
+[2026-11-17 21:19:34.199] [999700000000007|nas] [debug] SQN-MS [000000000000]
+[2026-11-17 21:19:34.205] [999700000000007|nas] [debug] Security Mode Command received
+[2026-11-17 21:19:34.206] [999700000000007|nas] [debug] Selected integrity[2] ciphering[0]
+[2026-11-17 21:19:34.215] [999700000000007|nas] [debug] Registration accept received
+[2026-11-17 21:19:34.215] [999700000000007|nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+[2026-11-17 21:19:34.215] [999700000000007|nas] [debug] Sending Registration Complete
+[2026-11-17 21:19:34.215] [999700000000007|nas] [info] Initial Registration is successful
+[2026-11-17 21:19:34.215] [999700000000007|nas] [debug] Sending PDU Session Establishment Request
+[2026-11-17 21:19:34.215] [999700000000007|nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+[2026-11-17 21:19:34.418] [999700000000007|nas] [debug] Configuration Update Command received
+[2026-11-17 21:19:34.427] [999700000000007|nas] [debug] PDU Session Establishment Accept received
+[2026-11-17 21:19:34.427] [999700000000007|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-11-17 21:19:34.440] [999700000000007|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun9, 10.45.13.130] is up.

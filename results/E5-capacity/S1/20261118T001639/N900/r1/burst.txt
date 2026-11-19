@@ -1,0 +1,1 @@
+ues=900 sessions_ok=500 burst_s=255.096600281 tun_up=18

@@ -1,0 +1,7 @@
+# Packet captures are large; per-UE latencies derived from them are kept (latency.csv)
+*.pcapng
+# Generated Open5GS configs for the CNF scenario (re-render with cnf/scripts/render-cnf-configs.sh)
+cnf/configs/
+# Cached per-scenario metadata used while a campaign runs
+results/.metadata-*.json
+.DS_Store
