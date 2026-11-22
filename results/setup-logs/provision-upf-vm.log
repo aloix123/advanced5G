@@ -48,12 +48,10 @@ Hit:1 http://ports.ubuntu.com/ubuntu-ports jammy InRelease
 Hit:2 http://ports.ubuntu.com/ubuntu-ports jammy-updates InRelease
 Hit:3 http://ports.ubuntu.com/ubuntu-ports jammy-backports InRelease
 Hit:4 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease
-Ign:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease
 Get:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease [24.3 kB]
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-Get:7 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main Translation-en [2184 B]
 Get:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages [3356 B]
-Fetched 29.9 kB in 29s (1035 B/s)
+Get:7 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main Translation-en [2184 B]
+Fetched 29.9 kB in 1s (20.9 kB/s)
 Reading package lists...
 PPA publishes dbgsym, you may need to include 'main/debug' component
 Repository: 'deb https://ppa.launchpadcontent.net/open5gs/latest/ubuntu/ jammy main'

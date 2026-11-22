@@ -2,7 +2,7 @@
 
 This is the runbook for the testbed actually built from [architecture.md](../architecture.md):
 scenario **S1** (VNF – Virtualized Network Functions in VMs) and **S2** (CNF – Containerized
-Network Functions on Docker Compose). Results are in [results.md](results.md).
+Network Functions on Docker Compose).
 
 Acronyms: 5GC (5G Core), NF (Network Function), AMF (Access and Mobility Management Function),
 SMF (Session Management Function), UPF (User Plane Function), NRF (NF Repository Function),
@@ -12,30 +12,30 @@ UE (User Equipment), VIM (Virtualized Infrastructure Manager), MANO (Management 
 
 ## 1. What runs where
 
-| VM | vCPU / RAM / disk | Scenario | Contents |
-|----|-------------------|----------|----------|
-| `ran-vm` | 2 / 2 GB / 15 GB | all | UERANSIM v3.3.0 (gNB + UEs), tshark, iperf3 client |
-| `dn-vm` | 1 / 1 GB / 5 GB | all | iperf3 server (Data Network, N6 side) |
-| `cp-vm` | 2 / 3 GB / 15 GB | S1 | Open5GS control plane (NRF, SCP, AMF, SMF, AUSF, UDM, UDR, PCF, NSSF, BSF) + MongoDB 8.0, systemd |
-| `upf-vm` | 1 / 1 GB / 10 GB | S1 | Open5GS UPF, `ogstun`, N6 NAT |
-| `cnf-host` | 3 / 4 GB / 30 GB | S2 | Docker Engine 29.10 + Compose; 11 Open5GS containers + `mongo:8.0` |
-| `ausf-vm` | 1 / 1 GB / 10 GB | S1 (E5 only) | a second AUSF for the scale-out experiment |
+| VM         | vCPU / RAM / disk | Scenario     | Contents                                                                                          |
+| ---------- | ----------------- | ------------ | ------------------------------------------------------------------------------------------------- |
+| `ran-vm`   | 2 / 2 GB / 15 GB  | all          | UERANSIM v3.3.0 (gNB + UEs), tshark, iperf3 client                                                |
+| `dn-vm`    | 1 / 1 GB / 5 GB   | all          | iperf3 server (Data Network, N6 side)                                                             |
+| `cp-vm`    | 2 / 3 GB / 15 GB  | S1           | Open5GS control plane (NRF, SCP, AMF, SMF, AUSF, UDM, UDR, PCF, NSSF, BSF) + MongoDB 8.0, systemd |
+| `upf-vm`   | 1 / 1 GB / 10 GB  | S1           | Open5GS UPF, `ogstun`, N6 NAT                                                                     |
+| `cnf-host` | 3 / 4 GB / 30 GB  | S2           | Docker Engine 29.10 + Compose; 11 Open5GS containers + `mongo:8.0`                                |
+| `ausf-vm`  | 1 / 1 GB / 10 GB  | S1 (E5 only) | a second AUSF for the scale-out experiment                                                        |
 
 Open5GS **2.8.0~jammy5** (PPA `open5gs/latest`) on both sides: the same packages in the VMs and in
 the `open5gs:local` image. All VMs: Ubuntu 22.04 arm64, kernel 5.15, Apple Virtualization.framework.
 
 ## 2. Deviations from architecture.md (and why)
 
-| architecture.md | Built | Reason |
-|-----------------|-------|--------|
-| Multipass as VM manager | **Lima 2.3** (`limactl`, `vmType: vz`) | The Multipass installer needs `sudo` (a password); Lima installs from Homebrew without root and also runs VMs on Apple's hypervisor. One VM per unit, exactly as designed. |
-| Multipass bridge `192.168.64.0/24` | Lima network **`lima:user-v2`**, `192.168.104.0/24` | On this macOS (26.6) the rootless `vzNAT` bridge marks every VM port as *private*: VMs reach the Mac but not each other (no N2/N3/N6). `user-v2` is Lima's rootless virtual switch with VM-to-VM traffic; SCTP works. It is a userspace switch, so absolute throughput is lower than a kernel bridge – identical for S1 and S2. |
-| cloud-init files | shell provisioning scripts (`*/provision/*.sh`), same package lists | Work with any VM manager (run them inside any Ubuntu 22.04 VM). |
-| `open5gs-dbctl add` × 1000 | one bulk upsert in `provision-subscribers.sh` | Same document schema as `open5gs-dbctl add`, seconds instead of minutes. |
-| Compose mounts configs over `/etc/open5gs` | mounted at `/etc/open5gs/custom` | Mounting over `/etc/open5gs` hid the image's `tls/` directory and the SMF (freeDiameter) failed to start. Now S2 loads exactly the same extra files as S1. |
-| — | S1: SCP also listens on `CP_IP:7777` | Needed only so the E5 AUSF in `ausf-vm` can register and reach UDM; applied in every S1 run. |
-| `probe-ready.sh` restarts the only gNB/UE | dedicated probe gNB (RLS `127.0.0.2`, gNB ID 2) and probe UE (IMSI `999700000001000`) | Probing never disturbs the "existing session" UE used in E6/E7. |
-| OrbStack stopped during measurements | OrbStack left running | It was running a user machine (`ubuntu`); stopping it would kill that. It is the same background load for S1 and S2. |
+| architecture.md                            | Built                                                                                 | Reason                                                                                                                                                                                                                                                                                                                          |
+| ------------------------------------------ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Multipass as VM manager                    | **Lima 2.3** (`limactl`, `vmType: vz`)                                                | The Multipass installer needs `sudo` (a password); Lima installs from Homebrew without root and also runs VMs on Apple's hypervisor. One VM per unit, exactly as designed.                                                                                                                                                      |
+| Multipass bridge `192.168.64.0/24`         | Lima network **`lima:user-v2`**, `192.168.104.0/24`                                   | On this macOS (26.6) the rootless `vzNAT` bridge marks every VM port as _private_: VMs reach the Mac but not each other (no N2/N3/N6). `user-v2` is Lima's rootless virtual switch with VM-to-VM traffic; SCTP works. It is a userspace switch, so absolute throughput is lower than a kernel bridge – identical for S1 and S2. |
+| cloud-init files                           | shell provisioning scripts (`*/provision/*.sh`), same package lists                   | Work with any VM manager (run them inside any Ubuntu 22.04 VM).                                                                                                                                                                                                                                                                 |
+| `open5gs-dbctl add` × 1000                 | one bulk upsert in `provision-subscribers.sh`                                         | Same document schema as `open5gs-dbctl add`, seconds instead of minutes.                                                                                                                                                                                                                                                        |
+| Compose mounts configs over `/etc/open5gs` | mounted at `/etc/open5gs/custom`                                                      | Mounting over `/etc/open5gs` hid the image's `tls/` directory and the SMF (freeDiameter) failed to start. Now S2 loads exactly the same extra files as S1.                                                                                                                                                                      |
+| —                                          | S1: SCP also listens on `CP_IP:7777`                                                  | Needed only so the E5 AUSF in `ausf-vm` can register and reach UDM; applied in every S1 run.                                                                                                                                                                                                                                    |
+| `probe-ready.sh` restarts the only gNB/UE  | dedicated probe gNB (RLS `127.0.0.2`, gNB ID 2) and probe UE (IMSI `999700000001000`) | Probing never disturbs the "existing session" UE used in E6/E7.                                                                                                                                                                                                                                                                 |
+| OrbStack stopped during measurements       | OrbStack left running                                                                 | It was running a user machine (`ubuntu`); stopping it would kill that. It is the same background load for S1 and S2.                                                                                                                                                                                                            |
 
 ## 3. Repository layout (testbed parts)
 
@@ -114,16 +114,16 @@ NLIST="10 100" bash measurements/experiments.sh S2 E3 1  # choose UE counts
 python3 analysis/summarize.py && open results/summary/summary.md
 ```
 
-| Experiment | RQ | What it does | Raw output |
-|------------|----|--------------|------------|
-| `E1` | RQ2 | core start (S1: boot both VMs; S2: `compose down/up`), S2 VM boot, AMF restart; time to first served UE | `E1-startup/*/startup.csv` |
-| `E2` | RQ1 | 60 s of `pidstat`/`vmstat`/`free` in the core VMs + `top` on the Mac, in 3 states: idle, 200 UEs, 50 Mbit/s UDP; disk usage | `E2-resources/*/<state>/r*/` |
-| `E3` | RQ3 | N UEs register + PDU session at once; per-UE latency from the N2 capture | `E3-cp/*/N*/r*/latency.csv` |
-| `E4` | RQ4 | RTT (ping), TCP, UDP 50 Mbit/s through the tunnel; UPF CPU per phase; no-tunnel baseline | `E4-up/*/r*/` |
-| `E5` | RQ5 | AUSF scale-out 1→2 (S1: start `ausf-vm`; S2: `--scale ausf=2`), then 100 UEs to see if the new instance gets traffic | `E5-scale/*/scaleout.csv` |
-| `E6` | RQ6 | `kill -9` of AMF / SMF / UPF; time to new process, to first served UE, outage of an existing session | `E6-resilience/*/resilience.csv` |
-| `E6host` | RQ6 | power-off (`limactl stop -f`) + start of a core VM | `E6-hostfail/*/hostfail.csv` |
-| `E7` | RQ2/RQ7 | change an AMF setting and apply it | `E7-config/*/config-change.csv` |
+| Experiment | RQ      | What it does                                                                                                                | Raw output                       |
+| ---------- | ------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| `E1`       | RQ2     | core start (S1: boot both VMs; S2: `compose down/up`), S2 VM boot, AMF restart; time to first served UE                     | `E1-startup/*/startup.csv`       |
+| `E2`       | RQ1     | 60 s of `pidstat`/`vmstat`/`free` in the core VMs + `top` on the Mac, in 3 states: idle, 200 UEs, 50 Mbit/s UDP; disk usage | `E2-resources/*/<state>/r*/`     |
+| `E3`       | RQ3     | N UEs register + PDU session at once; per-UE latency from the N2 capture                                                    | `E3-cp/*/N*/r*/latency.csv`      |
+| `E4`       | RQ4     | RTT (ping), TCP, UDP 50 Mbit/s through the tunnel; UPF CPU per phase; no-tunnel baseline                                    | `E4-up/*/r*/`                    |
+| `E5`       | RQ5     | AUSF scale-out 1→2 (S1: start `ausf-vm`; S2: `--scale ausf=2`), then 100 UEs to see if the new instance gets traffic        | `E5-scale/*/scaleout.csv`        |
+| `E6`       | RQ6     | `kill -9` of AMF / SMF / UPF; time to new process, to first served UE, outage of an existing session                        | `E6-resilience/*/resilience.csv` |
+| `E6host`   | RQ6     | power-off (`limactl stop -f`) + start of a core VM                                                                          | `E6-hostfail/*/hostfail.csv`     |
+| `E7`       | RQ2/RQ7 | change an AMF setting and apply it                                                                                          | `E7-config/*/config-change.csv`  |
 
 Whole campaign (both scenarios, ABBA-interleaved, ≈ 3.5 h, keeps the Mac awake):
 
@@ -137,14 +137,14 @@ Before measuring: Mac on power, other heavy apps closed. Every result directory 
 
 ## 7. Looking at the core yourself
 
-| | S1 (VNF) | S2 (CNF) |
-|-|----------|----------|
-| NF status | `vm cp-vm systemctl status 'open5gs-*'` | `vm cnf-host sudo docker compose -f $REPO/cnf/docker/docker-compose.yml ps` |
-| Logs | `vm cp-vm sudo tail -f /var/log/open5gs/amf.log` | `... docker compose ... logs -f amf` |
-| Metrics (Prometheus text) | `vm cp-vm curl -s $CP_IP:9090/metrics` (AMF), `:9091` SMF, `:9092` PCF; `vm upf-vm curl -s $UPF_IP:9093/metrics` | `vm cnf-host sudo docker compose ... exec amf curl -s localhost:9090/metrics` |
-| Live resources | `vm cp-vm pidstat -u -r -C open5gs 1` | `vm cnf-host sudo docker stats` or the same `pidstat` |
-| NRF registry | `vm cp-vm curl -s --http2-prior-knowledge http://127.0.0.10:7777/nnrf-nfm/v1/nf-instances` | `... exec -T nrf curl -s --http2-prior-knowledge http://nrf:7777/nnrf-nfm/v1/nf-instances` |
-| Host cost per VM | `limactl list`; Activity Monitor: `com.apple.Virtualization.VirtualMachine` processes (one per VM) | same |
+|                           | S1 (VNF)                                                                                                         | S2 (CNF)                                                                                   |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| NF status                 | `vm cp-vm systemctl status 'open5gs-*'`                                                                          | `vm cnf-host sudo docker compose -f $REPO/cnf/docker/docker-compose.yml ps`                |
+| Logs                      | `vm cp-vm sudo tail -f /var/log/open5gs/amf.log`                                                                 | `... docker compose ... logs -f amf`                                                       |
+| Metrics (Prometheus text) | `vm cp-vm curl -s $CP_IP:9090/metrics` (AMF), `:9091` SMF, `:9092` PCF; `vm upf-vm curl -s $UPF_IP:9093/metrics` | `vm cnf-host sudo docker compose ... exec amf curl -s localhost:9090/metrics`              |
+| Live resources            | `vm cp-vm pidstat -u -r -C open5gs 1`                                                                            | `vm cnf-host sudo docker stats` or the same `pidstat`                                      |
+| NRF registry              | `vm cp-vm curl -s --http2-prior-knowledge http://127.0.0.10:7777/nnrf-nfm/v1/nf-instances`                       | `... exec -T nrf curl -s --http2-prior-knowledge http://nrf:7777/nnrf-nfm/v1/nf-instances` |
+| Host cost per VM          | `limactl list`; Activity Monitor: `com.apple.Virtualization.VirtualMachine` processes (one per VM)               | same                                                                                       |
 
 ## 8. Stop, restart, delete
 
@@ -157,10 +157,10 @@ limactl delete -f ran-vm dn-vm cp-vm upf-vm cnf-host ausf-vm   # remove everythi
 
 ## 9. Troubleshooting seen while building
 
-| Symptom | Cause / fix |
-|---------|-------------|
-| gNB stuck at "Trying to establish SCTP connection", ARP unanswered between VMs | `vzNAT` isolates VMs on macOS 26. Use `lima:user-v2` (`limactl edit <vm> --set '.networks = [{"lima":"user-v2"}]'`). |
-| SCP fails "Address already in use" on cp-vm | Two NFs on the same `IP:7777`; only the SCP gets the extra external listener. |
-| S2 SMF restarts with freeDiameter "Invalid argument" | `/etc/open5gs/tls` hidden by a volume; mount configs at `/etc/open5gs/custom`. |
-| S2 core needs ~14 s after `compose up` | NFs start before the NRF listens; their first NRF registration fails and Open5GS retries after ~10 s. `depends_on` waits for container start, not readiness. A healthcheck + `condition: service_healthy` on `nrf` would shorten this. |
-| `git describe` in ran-vm: "dubious ownership" | Use `sudo git -C /opt/UERANSIM describe --tags`. |
+| Symptom                                                                        | Cause / fix                                                                                                                                                                                                                            |
+| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| gNB stuck at "Trying to establish SCTP connection", ARP unanswered between VMs | `vzNAT` isolates VMs on macOS 26. Use `lima:user-v2` (`limactl edit <vm> --set '.networks = [{"lima":"user-v2"}]'`).                                                                                                                   |
+| SCP fails "Address already in use" on cp-vm                                    | Two NFs on the same `IP:7777`; only the SCP gets the extra external listener.                                                                                                                                                          |
+| S2 SMF restarts with freeDiameter "Invalid argument"                           | `/etc/open5gs/tls` hidden by a volume; mount configs at `/etc/open5gs/custom`.                                                                                                                                                         |
+| S2 core needs ~14 s after `compose up`                                         | NFs start before the NRF listens; their first NRF registration fails and Open5GS retries after ~10 s. `depends_on` waits for container start, not readiness. A healthcheck + `condition: service_healthy` on `nrf` would shorten this. |
+| `git describe` in ran-vm: "dubious ownership"                                  | Use `sudo git -C /opt/UERANSIM describe --tags`.                                                                                                                                                                                       |

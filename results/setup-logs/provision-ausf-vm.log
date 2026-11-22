@@ -26,21 +26,10 @@ Hit:1 http://ports.ubuntu.com/ubuntu-ports jammy InRelease
 Hit:2 http://ports.ubuntu.com/ubuntu-ports jammy-updates InRelease
 Hit:3 http://ports.ubuntu.com/ubuntu-ports jammy-backports InRelease
 Hit:4 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease
-Ign:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease
-Ign:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease
-Ign:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease
 Get:5 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy InRelease [24.3 kB]
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-Ign:7 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main Translation-en
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
+Get:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages [3356 B]
 Get:7 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main Translation-en [2184 B]
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-Err:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-  503  Service Unavailable [IP: 185.125.189.186 443]
-Ign:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages
-Get:6 https://ppa.launchpadcontent.net/open5gs/latest/ubuntu jammy/main arm64 Packages [3584 B]
-Fetched 30.1 kB in 1min 20s (378 B/s)
+Fetched 29.9 kB in 1s (27.7 kB/s)
 Reading package lists...
 PPA publishes dbgsym, you may need to include 'main/debug' component
 Repository: 'deb https://ppa.launchpadcontent.net/open5gs/latest/ubuntu/ jammy main'
